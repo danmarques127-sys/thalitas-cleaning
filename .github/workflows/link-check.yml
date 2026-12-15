@@ -1,25 +1,83 @@
 ﻿name: Link Check
 
+# v2 (2026-12-15): the public site lives in thalitas-cleaning/ and is generated
+# from site-src/thalitas-cleaning/ by build.py (Python standard library only).
+#  1. build      - rebuilds the site and fails if the committed HTML is out of date.
+#  2. local      - every internal link, image, srcset and anchor must resolve (blocking).
+#  3. external   - outbound links (social profiles, Formspree, YouTube); reported but
+#                  non-blocking, because social networks often refuse automated clients.
+
 on:
   push:
     branches: [ "main" ]
   pull_request:
+  schedule:
+    - cron: "17 9 * * 1"   # weekly external re-check (Mondays 09:17 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
-  lychee:
+  build:
+    name: Build is in sync with sources
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run lychee link checker
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild the site
+        run: python3 site-src/thalitas-cleaning/build.py
+
+      - name: Fail if generated files differ from the commit
+        run: |
+          if ! git diff --quiet -- thalitas-cleaning; then
+            echo "::error::thalitas-cleaning/ is out of date. Run: python3 site-src/thalitas-cleaning/build.py and commit the result."
+            git --no-pager diff --stat -- thalitas-cleaning
+            exit 1
+          fi
+
+  local-links:
+    name: Internal links (blocking)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check internal links offline
         uses: lycheeverse/lychee-action@v2
         with:
-          args: >
-            --verbose
+          fail: true
+          args: >-
+            --offline
             --no-progress
-            --accept 200,204,301,302,307,308,429
+            --include-fragments
+            --root-dir ${{ github.workspace }}/thalitas-cleaning
+            --exclude-path thalitas-cleaning/archive
+            'thalitas-cleaning/**/*.html'
+
+  external-links:
+    name: External links (report only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check external links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          args: >-
+            --no-progress
+            --accept 200,204,301,302,307,308,403,429,999
             --exclude-mail
             --max-redirects 10
-            .
+            --exclude '^https://www\.thalitascleaning\.com/'
+            --exclude '^https://(www\.)?(facebook|instagram|x|twitter)\.com/'
+            --exclude '^https://wa\.me/'
+            --exclude '^https://www\.googletagmanager\.com/'
+            --exclude-path thalitas-cleaning/archive
+            'thalitas-cleaning/**/*.html'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
