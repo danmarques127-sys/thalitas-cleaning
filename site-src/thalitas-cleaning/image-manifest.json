@@ -1,0 +1,803 @@
+{
+ "blog/bathroom-deep-clean": {
+  "og": "assets/img/og/bathroom-deep-clean.jpg",
+  "variants": {
+   "1600": {
+    "height": 1001,
+    "src": "assets/img/blog/bathroom-deep-clean-1600.webp",
+    "width": 1500
+   },
+   "800": {
+    "height": 534,
+    "src": "assets/img/blog/bathroom-deep-clean-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "blog/eco-friendly-supplies": {
+  "og": "assets/img/og/eco-friendly-supplies.jpg",
+  "variants": {
+   "1600": {
+    "height": 600,
+    "src": "assets/img/blog/eco-friendly-supplies-1600.webp",
+    "width": 900
+   },
+   "800": {
+    "height": 533,
+    "src": "assets/img/blog/eco-friendly-supplies-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "blog/fresh-bed-sheets": {
+  "og": "assets/img/og/fresh-bed-sheets.jpg",
+  "variants": {
+   "1600": {
+    "height": 657,
+    "src": "assets/img/blog/fresh-bed-sheets-1600.webp",
+    "width": 1000
+   },
+   "800": {
+    "height": 526,
+    "src": "assets/img/blog/fresh-bed-sheets-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "blog/laundry-room": {
+  "og": "assets/img/og/laundry-room.jpg",
+  "variants": {
+   "800": {
+    "height": 400,
+    "src": "assets/img/blog/laundry-room-800.webp",
+    "width": 599
+   }
+  }
+ },
+ "blog/lvp-floor-mop": {
+  "og": "assets/img/og/lvp-floor-mop.jpg",
+  "variants": {
+   "1600": {
+    "height": 720,
+    "src": "assets/img/blog/lvp-floor-mop-1600.webp",
+    "width": 1280
+   },
+   "800": {
+    "height": 450,
+    "src": "assets/img/blog/lvp-floor-mop-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "blog/refrigerator-cleaning": {
+  "og": "assets/img/og/refrigerator-cleaning.jpg",
+  "variants": {
+   "800": {
+    "height": 400,
+    "src": "assets/img/blog/refrigerator-cleaning-800.webp",
+    "width": 600
+   }
+  }
+ },
+ "blog/stove-degreasing": {
+  "og": "assets/img/og/stove-degreasing.jpg",
+  "variants": {
+   "800": {
+    "height": 408,
+    "src": "assets/img/blog/stove-degreasing-800.webp",
+    "width": 612
+   }
+  }
+ },
+ "brand/emblem-160": {
+  "variants": {
+   "x": {
+    "height": 160,
+    "src": "assets/img/brand/thalitas-emblem-160.webp",
+    "width": 174
+   }
+  }
+ },
+ "brand/emblem-320": {
+  "variants": {
+   "x": {
+    "height": 320,
+    "src": "assets/img/brand/thalitas-emblem-320.webp",
+    "width": 349
+   }
+  }
+ },
+ "brand/floral": {
+  "variants": {
+   "1600": {
+    "height": 461,
+    "src": "assets/img/brand/floral-line-art-1600.webp",
+    "width": 1600
+   }
+  }
+ },
+ "brand/wordmark-128": {
+  "variants": {
+   "x": {
+    "height": 128,
+    "src": "assets/img/brand/thalitas-wordmark-128.webp",
+    "width": 316
+   }
+  }
+ },
+ "brand/wordmark-64": {
+  "variants": {
+   "x": {
+    "height": 64,
+    "src": "assets/img/brand/thalitas-wordmark-64.webp",
+    "width": 158
+   }
+  }
+ },
+ "moveout/bathroom-shower": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/bathroom-shower-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/bathroom-shower-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/bedroom-move-in-ready": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/bedroom-move-in-ready-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/bedroom-move-in-ready-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/empty-bedroom": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/empty-bedroom-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/empty-bedroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/empty-room-hardwood": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/empty-room-hardwood-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/empty-room-hardwood-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/farmhouse-sink-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/farmhouse-sink-kitchen-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/farmhouse-sink-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/galley-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/galley-kitchen-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/galley-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/granite-island": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/granite-island-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/granite-island-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/hallway-hardwood": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/hallway-hardwood-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/hallway-hardwood-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/hex-tile-bathroom": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/hex-tile-bathroom-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/hex-tile-bathroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/kitchen-and-hallway": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/kitchen-and-hallway-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/kitchen-and-hallway-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/kitchen-overview": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/kitchen-overview-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/kitchen-overview-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/kitchen-sink-wall": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/kitchen-sink-wall-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/kitchen-sink-wall-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/living-room-hardwood": {
+  "og": "assets/img/og/living-room-hardwood.jpg",
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/living-room-hardwood-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/living-room-hardwood-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/living-room-move-in": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/living-room-move-in-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/living-room-move-in-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/modern-vanity": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/modern-vanity-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/modern-vanity-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/oak-floor-dining": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/oak-floor-dining-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/oak-floor-dining-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/open-living-area": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/open-living-area-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/open-living-area-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/range-and-backsplash": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/range-and-backsplash-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/range-and-backsplash-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/renovated-kitchen": {
+  "og": "assets/img/og/renovated-kitchen.jpg",
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/renovated-kitchen-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/renovated-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/renovated-kitchen-range": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/renovated-kitchen-range-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/renovated-kitchen-range-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/undermount-sink-detail": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/undermount-sink-detail-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/undermount-sink-detail-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/wall-oven-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/wall-oven-kitchen-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/wall-oven-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/white-range-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/moveout/white-range-kitchen-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/moveout/white-range-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "og/default": {
+  "og": "assets/img/og/thalitas-cleaning-default.jpg"
+ },
+ "stock/deep-cleaning-team": {
+  "variants": {
+   "800": {
+    "height": 360,
+    "src": "assets/img/stock/deep-cleaning-team-800.webp",
+    "width": 640
+   }
+  }
+ },
+ "stock/janitorial-lobby": {
+  "variants": {
+   "800": {
+    "height": 360,
+    "src": "assets/img/stock/janitorial-lobby-800.webp",
+    "width": 640
+   }
+  }
+ },
+ "stock/janitorial-supply-room": {
+  "variants": {
+   "1600": {
+    "height": 619,
+    "src": "assets/img/stock/janitorial-supply-room-1600.webp",
+    "width": 1100
+   },
+   "800": {
+    "height": 450,
+    "src": "assets/img/stock/janitorial-supply-room-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "stock/move-out-boxes": {
+  "variants": {
+   "1600": {
+    "height": 667,
+    "src": "assets/img/stock/move-out-boxes-1600.webp",
+    "width": 1000
+   },
+   "800": {
+    "height": 534,
+    "src": "assets/img/stock/move-out-boxes-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "stock/move-out-truck": {
+  "og": "assets/img/og/move-out-truck.jpg",
+  "variants": {
+   "800": {
+    "height": 445,
+    "src": "assets/img/stock/move-out-truck-800.webp",
+    "width": 690
+   }
+  }
+ },
+ "stock/office-floor-cleaning": {
+  "og": "assets/img/og/office-floor-cleaning.jpg",
+  "variants": {
+   "800": {
+    "height": 408,
+    "src": "assets/img/stock/office-floor-cleaning-800.webp",
+    "width": 612
+   }
+  }
+ },
+ "stock/post-construction-vacuum": {
+  "variants": {
+   "1600": {
+    "height": 1068,
+    "src": "assets/img/stock/post-construction-vacuum-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 534,
+    "src": "assets/img/stock/post-construction-vacuum-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "stock/recurring-cleaning": {
+  "variants": {
+   "800": {
+    "height": 533,
+    "src": "assets/img/stock/recurring-cleaning-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "team/thalita-founder-cleaning": {
+  "variants": {
+   "1600": {
+    "height": 2048,
+    "src": "assets/img/team/thalita-founder-cleaning-1600.webp",
+    "width": 1365
+   },
+   "800": {
+    "height": 1200,
+    "src": "assets/img/team/thalita-founder-cleaning-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "team/thalita-founder-duster": {
+  "variants": {
+   "800": {
+    "height": 1024,
+    "src": "assets/img/team/thalita-founder-duster-800.webp",
+    "width": 682
+   }
+  }
+ },
+ "team/thalita-founder-portrait": {
+  "og": "assets/img/og/thalita-founder-portrait.jpg",
+  "variants": {
+   "1600": {
+    "height": 2048,
+    "src": "assets/img/team/thalita-founder-portrait-1600.webp",
+    "width": 1365
+   },
+   "800": {
+    "height": 1200,
+    "src": "assets/img/team/thalita-founder-portrait-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/bathroom-deep-cleaned": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/bathroom-deep-cleaned-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/bathroom-deep-cleaned-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/bathroom-vanity-cleaned": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/bathroom-vanity-cleaned-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/bathroom-vanity-cleaned-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/dishwasher-front-polished": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/work/dishwasher-front-polished-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/dishwasher-front-polished-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/gas-stovetop-degreased": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/gas-stovetop-degreased-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/gas-stovetop-degreased-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/glass-shower-cleaned": {
+  "og": "assets/img/og/glass-shower-cleaned.jpg",
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/glass-shower-cleaned-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/glass-shower-cleaned-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/granite-counter-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/granite-counter-kitchen-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/granite-counter-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/hardwood-dining-room": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/hardwood-dining-room-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/hardwood-dining-room-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/kitchen-after-cleaning": {
+  "og": "assets/img/og/kitchen-after-cleaning.jpg",
+  "variants": {
+   "1600": {
+    "height": 1200,
+    "src": "assets/img/work/kitchen-after-cleaning-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 600,
+    "src": "assets/img/work/kitchen-after-cleaning-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/kitchen-floor-mopped": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/work/kitchen-floor-mopped-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/kitchen-floor-mopped-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/living-room-refreshed": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/living-room-refreshed-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/living-room-refreshed-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/marble-vanity-bathroom": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/marble-vanity-bathroom-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/marble-vanity-bathroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/marble-vanity-detail": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/marble-vanity-detail-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/marble-vanity-detail-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/microwave-interior-cleaned": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/microwave-interior-cleaned-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/microwave-interior-cleaned-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/sink-grid-detail": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/sink-grid-detail-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/sink-grid-detail-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "work/stainless-sink-cleaned": {
+  "variants": {
+   "1600": {
+    "height": 1600,
+    "src": "assets/img/work/stainless-sink-cleaned-1600.webp",
+    "width": 1200
+   },
+   "800": {
+    "height": 1067,
+    "src": "assets/img/work/stainless-sink-cleaned-800.webp",
+    "width": 800
+   }
+  }
+ }
+}
