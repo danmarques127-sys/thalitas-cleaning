@@ -29,6 +29,29 @@
 
 ---
 
+## [v2.1.0] — Client photo library and before/after
+**Release date:** 2026-12-15 · **Status:** not deployed to production
+
+### Added
+- 30 photos from the client's Google Drive folder ("01 Material bruto"), resized and stripped of metadata. The "Comercial" subfolder was not used.
+- Before/after pairs (`[[before_after]]`, data in `BEFORE_AFTER`): 3 on the home page, 6 on Deep Cleaning.
+- Photo galleries and before/after pairs are swipe carousels with arrows below 1180 px; desktop keeps the grid.
+- Commercial page: band introducing Thalita's Commercial Cleaning (green and gold). Its button opens the contact page (`COMMERCIAL_URL`).
+- Four blog articles: ceiling fans and lights, soap scum, post-construction checklist, office cleaning checklist.
+- New photos in the home, Residential, Move-In/Move-Out and Post-Construction galleries.
+
+### Changed
+- Phones and tablets: sections are centred, service cards are a carousel, and carousels show whole items only (1 on phones, 2 on tablets).
+- "Light commercial" is now "commercial cleaning" across the site.
+
+### Fixed
+- Blog page: card titles were oversized and underlined; they now match the cards on the other pages.
+- Mobile menu was cut to the height of the header; it now opens full height and slides in from the right.
+- Desktop sub-menus no longer close while the pointer moves from the button to the options.
+- `build.py` and `optimize_images.py` now write UTF-8 with LF on Windows too, so a local build no longer alters unrelated files. `build.py` now needs Python 3.10+.
+
+---
+
 ## [v2.0.0] — Full rebuild of the residential site
 **Release date:** 2026-12-15 · **Status:** committed to GitHub `main`; **not deployed** to production (cPanel upload pending owner approval)
 

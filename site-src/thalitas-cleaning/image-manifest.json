@@ -1,4 +1,174 @@
 {
+ "ba/cooktop-after": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/cooktop-after-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/cooktop-after-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/cooktop-before": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/cooktop-before-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/cooktop-before-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/fan-after": {
+  "og": "assets/img/og/fan-after.jpg",
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/fan-after-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/fan-after-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/fan-before": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/fan-before-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/fan-before-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/fridge-after": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/fridge-after-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/fridge-after-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/fridge-before": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/fridge-before-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/fridge-before-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/lamp-after": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/lamp-after-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/lamp-after-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/lamp-before": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/lamp-before-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/lamp-before-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/sink-after": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/sink-after-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/sink-after-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/sink-before": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/sink-before-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/sink-before-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/tub-after": {
+  "og": "assets/img/og/tub-after.jpg",
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/tub-after-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/tub-after-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "ba/tub-before": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/ba/tub-before-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/ba/tub-before-800.webp",
+    "width": 800
+   }
+  }
+ },
  "blog/bathroom-deep-clean": {
   "og": "assets/img/og/bathroom-deep-clean.jpg",
   "variants": {
@@ -131,6 +301,146 @@
     "height": 64,
     "src": "assets/img/brand/thalitas-wordmark-64.webp",
     "width": 158
+   }
+  }
+ },
+ "homes/dining-room": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/dining-room-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/dining-room-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/guest-bedroom": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/guest-bedroom-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/guest-bedroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/living-room": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/living-room-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/living-room-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/open-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/open-kitchen-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/open-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/primary-bathroom": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/primary-bathroom-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/primary-bathroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/primary-bedroom": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/primary-bedroom-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/primary-bedroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/sitting-room": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/sitting-room-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/sitting-room-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/vaulted-bedroom": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/vaulted-bedroom-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/vaulted-bedroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "homes/wood-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/homes/wood-kitchen-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/homes/wood-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/apartment-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/moveout/apartment-kitchen-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/moveout/apartment-kitchen-800.webp",
+    "width": 800
    }
   }
  },
@@ -416,6 +726,20 @@
    }
   }
  },
+ "moveout/sunlit-great-room": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/moveout/sunlit-great-room-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/moveout/sunlit-great-room-800.webp",
+    "width": 800
+   }
+  }
+ },
  "moveout/undermount-sink-detail": {
   "variants": {
    "1600": {
@@ -426,6 +750,20 @@
    "800": {
     "height": 1067,
     "src": "assets/img/moveout/undermount-sink-detail-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "moveout/vaulted-living-room": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/moveout/vaulted-living-room-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/moveout/vaulted-living-room-800.webp",
     "width": 800
    }
   }
@@ -444,6 +782,20 @@
    }
   }
  },
+ "moveout/white-island-kitchen": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/moveout/white-island-kitchen-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/moveout/white-island-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
  "moveout/white-range-kitchen": {
   "variants": {
    "1600": {
@@ -454,6 +806,63 @@
    "800": {
     "height": 1067,
     "src": "assets/img/moveout/white-range-kitchen-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "newbuild/bathroom": {
+  "og": "assets/img/og/bathroom.jpg",
+  "variants": {
+   "1600": {
+    "height": 1200,
+    "src": "assets/img/newbuild/bathroom-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 600,
+    "src": "assets/img/newbuild/bathroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "newbuild/bedroom": {
+  "variants": {
+   "1600": {
+    "height": 1200,
+    "src": "assets/img/newbuild/bedroom-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 600,
+    "src": "assets/img/newbuild/bedroom-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "newbuild/lower-level": {
+  "variants": {
+   "1600": {
+    "height": 1200,
+    "src": "assets/img/newbuild/lower-level-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 600,
+    "src": "assets/img/newbuild/lower-level-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "newbuild/walk-in-shower": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/newbuild/walk-in-shower-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/newbuild/walk-in-shower-800.webp",
     "width": 800
    }
   }
@@ -471,6 +880,7 @@
   }
  },
  "stock/janitorial-lobby": {
+  "og": "assets/img/og/janitorial-lobby.jpg",
   "variants": {
    "800": {
     "height": 360,
@@ -546,6 +956,20 @@
    "800": {
     "height": 533,
     "src": "assets/img/stock/recurring-cleaning-800.webp",
+    "width": 800
+   }
+  }
+ },
+ "team/fridge-detail": {
+  "variants": {
+   "1600": {
+    "height": 2133,
+    "src": "assets/img/team/fridge-detail-1600.webp",
+    "width": 1600
+   },
+   "800": {
+    "height": 1066,
+    "src": "assets/img/team/fridge-detail-800.webp",
     "width": 800
    }
   }

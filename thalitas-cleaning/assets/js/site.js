@@ -42,7 +42,10 @@
     });
   });
   document.addEventListener("click", function (e) {
-    if (!desktop.matches) return;
+    if (!desktop.matches) {
+      if (nav && nav.classList.contains("is-open") && !e.target.closest(".site-header")) setNav(false);
+      return;
+    }
     if (!e.target.closest(".nav-list > li")) {
       document.querySelectorAll(".nav-parent[aria-expanded='true']").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
     }
@@ -69,6 +72,37 @@
   } else {
     reveals.forEach(function (el) { el.classList.add("is-visible"); });
   }
+
+  /* ---------- Carousels: arrows + counter (CSS hides them on desktop; swiping needs no JS) ---------- */
+  document.querySelectorAll(".gallery, .ba-grid, .service-grid").forEach(function (row) {
+    var items = row.children;
+    var bar = document.createElement("div");
+    bar.className = "carousel-nav";
+    bar.innerHTML = '<button type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span></span><button type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';
+    var prev = bar.firstChild, count = bar.children[1], next = bar.lastChild;
+    function step() { return items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : row.clientWidth; }
+    function update() {
+      var end = row.scrollLeft + row.clientWidth >= row.scrollWidth - 2;
+      var seen = Math.max(1, Math.floor((row.scrollLeft + row.clientWidth + 14) / step()));
+      count.textContent = (end ? items.length : Math.min(seen, items.length)) + " / " + items.length;
+      prev.disabled = row.scrollLeft < 2;
+      next.disabled = end;
+    }
+    var target = 0, lastGo = 0;
+    function go(dir) {
+      // A tap during the slide counts from where the slide is heading, so quick taps are not lost.
+      var from = Date.now() - lastGo < 1000 ? target : Math.round(row.scrollLeft / step());
+      target = Math.max(0, Math.min(Math.round((row.scrollWidth - row.clientWidth) / step()), from + dir));
+      lastGo = Date.now();
+      row.scrollTo({ left: target * step(), behavior: reduce ? "auto" : "smooth" });
+    }
+    prev.addEventListener("click", function () { go(-1); });
+    next.addEventListener("click", function () { go(1); });
+    row.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    row.after(bar);
+    update();
+  });
 
   /* ---------- Video facade: loads YouTube (nocookie) only on click ---------- */
   document.querySelectorAll(".video-facade").forEach(function (btn) {

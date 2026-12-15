@@ -12,7 +12,7 @@ v2 replaces the hand-copied v1 pages with a **small static-site builder**. The o
 
 ```
 site-src/thalitas-cleaning/
-  build.py              builder: Python 3.9+ standard library only
+  build.py              builder: Python 3.10+ standard library only
   pages/*.html          one file per page: <!--meta {json} --> header + body with [[tokens]]
   posts/*.html          one file per blog article (same format, "post" metadata)
   images/               original photos (sources for the image pipeline)
@@ -52,8 +52,10 @@ Everything shared lives at the top of `build.py`:
 | `NAV` | menu |
 | `SERVICES` | service cards |
 | `GALLERIES` | photo galleries |
+| `BEFORE_AFTER` | before/after pairs (home shows the first 3, Deep Cleaning shows all) |
 | `FAQ` | FAQ entries |
 | `GA_ID` / `GTM_ID` | analytics |
+| `COMMERCIAL_URL` | target of the big button on `commercial.html`: a page of this site, or the commercial site's `https://` address |
 | `FORM_ACTION` | Formspree endpoint |
 | `BUILD_DATE` | build date (also the sitemap lastmod) |
 
@@ -74,10 +76,10 @@ Copy a file in `posts/`, set `slug`, `title`, `seo_title`, `description`, `date_
 | `/deep-cleaning.html` | `pages/deep-cleaning.html` | Service (new) |
 | `/move-in-move-out.html` | `pages/move-in-move-out.html` | Service |
 | `/post-construction-cleaning.html` | `pages/post-construction-cleaning.html` | Service (new) |
-| `/commercial.html` | `pages/commercial.html` | Service (light commercial) |
+| `/commercial.html` | `pages/commercial.html` | Service (commercial) + commercial division band |
 | `/service-areas.html` | `pages/service-areas.html` | WebPage + coverage checker (new) |
 | `/contact-us.html` | `pages/contact-us.html` | ContactPage + form |
-| `/blog/` and `/blog/<slug>.html` (8 articles) | `pages/blog.html`, `posts/*.html` | CollectionPage / BlogPosting |
+| `/blog/` and `/blog/<slug>.html` (12 articles) | `pages/blog.html`, `posts/*.html` | CollectionPage / BlogPosting |
 | `/policy.html`, `/terms.html`, `/link.html` | `pages/` | WebPage |
 | `/404.html` | `pages/404.html` | noindex, not in sitemap |
 
@@ -120,7 +122,7 @@ Copy a file in `posts/`, set `slug`, `title`, `seo_title`, `description`, `date_
 
 **Known hosting caveat:** many Apache builds, cPanel included, ship a global `Alias /icons/ …`, which intercepts `/icons/*` before `.htaccess` runs. Local tests showed the `/icons/*` redirects work only when that alias is absent. If old `/icons/…` URLs still return the server's own icons after deployment, nothing breaks for visitors: they were favicon URLs.
 
-When a CSS or JS file changes, bump the `?v=` query in `head()` (currently `2.0.0`), because those files are cached as immutable for a year.
+When a CSS or JS file changes, bump the `?v=` query in `head()` (currently `2.1.0`), because those files are cached as immutable for a year.
 
 ## 6. Quality gates (v2.0.0 results, 2026-12-15)
 

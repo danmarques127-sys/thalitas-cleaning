@@ -10,7 +10,7 @@ Edit content in pages/*.html and posts/*.html, then run:
     python3 site-src/thalitas-cleaning/build.py
 Never edit the generated HTML by hand: it is overwritten on the next build.
 
-Standard library only (Python 3.8+).
+Standard library only (Python 3.10+).
 """
 import html
 import json
@@ -21,13 +21,14 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SITE = ROOT / "thalitas-cleaning"
-IMAGES = json.loads((HERE / "image-manifest.json").read_text())
-COVERAGE = json.loads((HERE / "coverage.json").read_text())
+IMAGES = json.loads((HERE / "image-manifest.json").read_text(encoding="utf-8"))
+COVERAGE = json.loads((HERE / "coverage.json").read_text(encoding="utf-8"))
 
 # ---------------------------------------------------------------- settings
 BUILD_DATE = "2026-12-15"          # sitemap lastmod / dateModified of pages
 BASE = "https://www.thalitascleaning.com/"
 GA_ID = "G-VG5LYYPR54"
+COMMERCIAL_URL = "contact-us.html"  # target of the big button on commercial.html; swap for the commercial site's https:// address when it exists
 GTM_ID = None                      # v1 had GTM-PZG4CD8X on the home only; see ARCHITECTURE.md
 FORM_ACTION = "https://formspree.io/f/xldoogpg"
 YOUTUBE_ID = "cY2G3dhW8qc"
@@ -68,7 +69,7 @@ NAV = [
         ("Deep Cleaning", "deep-cleaning.html"),
         ("Move-In / Move-Out", "move-in-move-out.html"),
         ("Post-Construction", "post-construction-cleaning.html"),
-        ("Light Commercial", "commercial.html"),
+        ("Commercial Cleaning", "commercial.html"),
     ]),
     ("Service Areas", "service-areas.html", None),
     ("Blog", "blog/index.html", None),
@@ -187,29 +188,33 @@ def og_image(key):
 # --------------------------------------------------------------- galleries
 GALLERIES = {
     "home": [
-        ("moveout/living-room-hardwood", "Bright living room with gleaming hardwood floors after a move-out clean"),
-        ("work/kitchen-after-cleaning", "Kitchen with wiped cabinets, clean counters and mopped floor after a home cleaning"),
+        ("team/fridge-detail", "Thalita's Cleaning team member in a pink branded shirt detailing the inside of a refrigerator"),
+        ("homes/open-kitchen", "Open kitchen and breakfast area after a recurring cleaning"),
+        ("moveout/white-island-kitchen", "White kitchen with quartz island and shining hardwood floor"),
+        ("homes/living-room", "Living room dusted, vacuumed and tidied"),
         ("work/glass-shower-cleaned", "Glass shower enclosure cleaned streak-free"),
-        ("moveout/renovated-kitchen", "Renovated kitchen cleaned and ready for move-in"),
-        ("work/gas-stovetop-degreased", "Gas stovetop and grates degreased and polished"),
-        ("moveout/hex-tile-bathroom", "Bathroom with hexagon tile floor and glass shower after cleaning"),
-        ("work/marble-vanity-bathroom", "Bathroom vanity and marble countertop after a deep clean"),
-        ("moveout/farmhouse-sink-kitchen", "Kitchen sink and quartz counters cleaned during a turnover"),
-        ("work/stainless-sink-cleaned", "Stainless steel kitchen sink scrubbed and polished"),
+        ("homes/primary-bathroom", "Primary bathroom with patterned tile floor after cleaning"),
+        ("moveout/sunlit-great-room", "Empty great room with sunlight reflecting on clean hardwood floors"),
+        ("homes/primary-bedroom", "Primary bedroom with made bed and vacuumed carpet"),
+        ("newbuild/walk-in-shower", "Modern bathroom with black-framed walk-in shower, cleaned"),
     ],
     "residential": [
+        ("homes/open-kitchen", "Open kitchen and breakfast area with freshly mopped floors"),
+        ("homes/living-room", "Living room with vacuumed rug, dusted mantel and tidy sofas"),
+        ("homes/primary-bathroom", "Primary bathroom with patterned tile floor and clean double-wide vanity"),
+        ("homes/primary-bedroom", "Primary bedroom with made bed and vacuumed carpet"),
+        ("homes/dining-room", "Dining room with polished table and clean hardwood floor"),
+        ("homes/wood-kitchen", "Wood-cabinet kitchen with clear counters and clean range"),
+        ("homes/sitting-room", "Sunny sitting room with clean windows and hardwood floor"),
+        ("homes/vaulted-bedroom", "Vaulted bedroom with dusted ceiling fan and clean wood floor"),
+        ("homes/guest-bedroom", "Guest bedroom with made bed and vacuumed area rug"),
         ("work/kitchen-after-cleaning", "Kitchen with clean counters and mopped floor after a recurring cleaning"),
         ("work/kitchen-floor-mopped", "Freshly mopped kitchen floor in an open-plan home"),
         ("work/bathroom-vanity-cleaned", "Bathroom vanity, mirror and floor cleaned"),
         ("work/hardwood-dining-room", "Hardwood dining room floor vacuumed and mopped"),
         ("work/granite-counter-kitchen", "Granite kitchen counter wiped and cleared"),
         ("work/living-room-refreshed", "Living room dusted and vacuumed"),
-        ("work/bathroom-deep-cleaned", "Bathroom vanity and tile floor after cleaning"),
         ("work/marble-vanity-detail", "Marble vanity top and sink detailed"),
-        ("work/microwave-interior-cleaned", "Microwave interior cleaned"),
-        ("work/sink-grid-detail", "Sink and drain grid scrubbed"),
-        ("work/glass-shower-cleaned", "Glass shower cleaned streak-free"),
-        ("work/dishwasher-front-polished", "Stainless dishwasher front polished"),
     ],
     "deep": [
         ("work/gas-stovetop-degreased", "Gas stovetop grates and burners degreased during a deep clean"),
@@ -222,6 +227,10 @@ GALLERIES = {
         ("work/dishwasher-front-polished", "Appliance front polished streak-free"),
     ],
     "moveout": [
+        ("moveout/white-island-kitchen", "Empty white kitchen with quartz island cleaned for move-in"),
+        ("moveout/vaulted-living-room", "Vaulted living room with clean hardwood floors after a move-out"),
+        ("moveout/sunlit-great-room", "Empty great room with clean windows and floors"),
+        ("moveout/apartment-kitchen", "Apartment kitchen with clean range, microwave and cabinets"),
         ("moveout/living-room-hardwood", "Empty living room with clean hardwood floors after a move-out clean"),
         ("moveout/open-living-area", "Open living area cleaned for the next tenant"),
         ("moveout/galley-kitchen", "Kitchen counters and cabinets cleaned during a move-out"),
@@ -236,6 +245,10 @@ GALLERIES = {
         ("moveout/living-room-move-in", "Living room cleaned for a move-in"),
     ],
     "postcon": [
+        ("newbuild/bedroom", "Newly finished bedroom with large black-framed windows"),
+        ("newbuild/bathroom", "Newly finished bathroom with double vanity and glass shower"),
+        ("newbuild/walk-in-shower", "New bathroom with wood-look tile and walk-in shower"),
+        ("newbuild/lower-level", "Newly finished lower level with clean floors and staircase"),
         ("moveout/renovated-kitchen", "Renovated kitchen after final cleaning"),
         ("moveout/renovated-kitchen-range", "New kitchen range and cabinets cleaned"),
         ("moveout/farmhouse-sink-kitchen", "New farmhouse sink and counters cleaned"),
@@ -253,9 +266,32 @@ def gallery(ctx, name, feature=False, captions=False):
     cls = "gallery gallery--feature" if feature else "gallery"
     out = [f'<div class="{cls}">']
     for i, (key, alt) in enumerate(items):
-        sizes = "(min-width: 1024px) 50vw, 100vw" if (feature and i == 0) else "(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
+        sizes = "(min-width: 1180px) 50vw, (min-width: 600px) 50vw, 100vw" if (feature and i == 0) else "(min-width: 1180px) 25vw, (min-width: 600px) 50vw, 100vw"
         cap = f"<figcaption>{esc(alt)}</figcaption>" if captions else ""
         out.append(f"<figure>{img(ctx, key, alt, sizes)}{cap}</figure>")
+    out.append("</div>")
+    return "\n".join(out)
+
+
+# before/after pairs: (image base name without -before/-after, what was cleaned)
+BEFORE_AFTER = [
+    ("ba/cooktop", "Gas cooktop"),
+    ("ba/sink", "Kitchen sink"),
+    ("ba/fan", "Ceiling fan"),
+    ("ba/tub", "Bathtub"),
+    ("ba/fridge", "Refrigerator"),
+    ("ba/lamp", "Pendant lamp"),
+]
+
+
+def before_after(ctx, count=None):
+    sizes = "(min-width: 1180px) 190px, (min-width: 600px) 25vw, 50vw"
+    out = ['<div class="ba-grid">']
+    for key, what in BEFORE_AFTER[:count]:
+        pair = "".join(
+            f'<div>{img(ctx, f"{key}-{when}", f"{what} {when} cleaning", sizes)}<span class="ba-tag ba-tag--{when}" aria-hidden="true">{when.title()}</span></div>'
+            for when in ("before", "after"))
+        out.append(f'<figure class="ba"><div class="ba-pair">{pair}</div><figcaption>{what}</figcaption></figure>')
     out.append("</div>")
     return "\n".join(out)
 
@@ -266,7 +302,7 @@ SERVICES = [
     ("deep-cleaning.html", "Deep Cleaning", "A detailed top-to-bottom reset: baseboards, build-up, appliances and the spots routine cleans miss.", "work/glass-shower-cleaned", "Glass shower detailed during a deep cleaning"),
     ("move-in-move-out.html", "Move-In / Move-Out", "Empty-home cleaning built to pass walkthroughs — inside cabinets, appliances and every edge.", "moveout/living-room-hardwood", "Empty living room after a move-out cleaning"),
     ("post-construction-cleaning.html", "Post-Construction", "Multi-pass removal of fine dust and job-site residue after remodels and renovations.", "moveout/renovated-kitchen", "Renovated kitchen after post-construction cleaning"),
-    ("commercial.html", "Light Commercial", "Offices, studios and small common areas cleaned on a schedule that fits your business.", "stock/office-floor-cleaning", "Office floor being mopped"),
+    ("commercial.html", "Commercial Cleaning", "Offices, studios and small common areas cleaned on a schedule that fits your business.", "stock/office-floor-cleaning", "Office floor being mopped"),
 ]
 
 
@@ -279,7 +315,7 @@ def services_grid(ctx, exclude=None):
         n += 1
         out.append(
             f'<a class="service-card reveal" href="{ctx.href(href)}">'
-            f'{img(ctx, key, alt, "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw")}'
+            f'{img(ctx, key, alt, "(min-width: 1024px) 33vw, (min-width: 600px) 50vw, 100vw")}'
             f'<span class="num">0{n}</span>'
             f'<div class="service-card-body"><h3>{title}</h3><p>{text}</p>'
             f'<span class="more">Explore service {icon("arrow")}</span></div></a>'
@@ -296,7 +332,7 @@ def services_grid(ctx, exclude=None):
 
 
 def quote_form(ctx, form_id, heading_level="h2", title="Get your free quote", page="Home"):
-    services = ["Recurring home cleaning", "Deep cleaning", "Move-in / move-out", "Post-construction", "Light commercial / office", "Not sure yet"]
+    services = ["Recurring home cleaning", "Deep cleaning", "Move-in / move-out", "Post-construction", "Commercial cleaning / office", "Not sure yet"]
     freqs = ["One-time", "Weekly", "Every two weeks", "Monthly", "Not sure yet"]
     f = form_id
 
@@ -352,7 +388,7 @@ def trust_strip(ctx):
 
 FAQ = [
     ("What services do you offer?",
-     """<p>We provide residential and light commercial cleaning across Greater Boston and MetroWest. Core services include:</p>
+     """<p>We provide residential and commercial cleaning across Greater Boston and MetroWest. Core services include:</p>
 <ul><li>Recurring maintenance (weekly, biweekly, monthly)</li><li>Deep cleaning (detailed top-to-bottom reset)</li><li>Move-in / move-out (empty homes and apartments)</li><li>Post-construction (fine dust removal, multi-pass)</li><li>One-time or seasonal cleanings</li><li>Office and common areas (restrooms, kitchens, floors)</li></ul>
 <p>Add-ons on request: inside ovens and fridges, inside cabinets (emptied), blinds and detailing, baseboard detailing, light fixtures. We can also offer upholstery and rug extraction where appropriate.</p>
 <p>Not included by default: exterior windows beyond safe reach, paint removal, mold remediation, biohazards, pest waste, high-risk ladder work, and tasks requiring specialized trade licensing.</p>"""),
@@ -448,6 +484,21 @@ def cta_band(ctx, title="Ready for a home that feels cared for?", text="Get a cl
 </div></div></section>"""
 
 
+def commercial_band(ctx):
+    href = COMMERCIAL_URL if COMMERCIAL_URL.startswith("https://") else ctx.href(COMMERCIAL_URL)
+    return f"""<section class="commercial-band" aria-labelledby="division-title"><div class="container">
+<p class="eyebrow">Our commercial division</p>
+<h2 id="division-title">Meet Thalita's <em>Commercial</em> Cleaning.</h2>
+<p class="lead">The same family-owned care our residential clients know, organized for business. Thalita's Commercial Cleaning is our team dedicated to offices, studios, professional suites, salons and shared common areas across Marlborough, MetroWest and Greater Boston.</p>
+<ul>
+<li>{icon("building")}<div><h3>Built around your business</h3><p>Routine, one-time and after-hours cleaning that never interrupts your operation.</p></div></li>
+<li>{icon("clipboard")}<div><h3>A clear scope of work</h3><p>A short walkthrough, a written scope and a fixed price before we start.</p></div></li>
+<li>{icon("shield")}<div><h3>People you can trust</h3><p>Insured, background-checked crews trained in safe cleaning practices.</p></div></li>
+</ul>
+<a class="commercial-btn" href="{esc(href)}">Meet Our Commercial Division {icon("arrow")}</a>
+</div></section>"""
+
+
 def video(ctx):
     return (f'<button class="video-facade" type="button" data-video="{YOUTUBE_ID}" data-title="Thalita\'s Cleaning — hear about us from our customers" aria-label="Play video: hear about Thalita\'s Cleaning from our customers">'
             f'{img(ctx, "team/thalita-founder-duster", "Video cover: Thalita holding a duster, introducing Thalita's Cleaning", "(min-width: 1024px) 50vw, 100vw")}'
@@ -526,9 +577,11 @@ COMPONENTS = {
     "faq": lambda ctx, a: faq_html(ctx),
     "process": lambda ctx, a: process(ctx),
     "gallery": lambda ctx, a: gallery(ctx, a[0], feature=("feature" in a[1:]), captions=("captions" in a[1:])),
+    "before_after": lambda ctx, a: before_after(ctx, int(a[0]) if a else None),
     "coverage": lambda ctx, a: coverage_checker(ctx),
     "reviews": lambda ctx, a: review_links(ctx),
     "cta_band": lambda ctx, a: cta_band(ctx, *a),
+    "commercial_band": lambda ctx, a: commercial_band(ctx),
     "video": lambda ctx, a: video(ctx),
     "posts": lambda ctx, a: post_cards(ctx, int(a[0]) if a and a[0].isdigit() else None, featured=("featured" in a)),
     "towns": lambda ctx, a: town_lists(ctx),
@@ -615,7 +668,7 @@ def head(ctx, meta, graph):
 <link rel="manifest" href="{p("site.webmanifest")}">
 <link rel="preload" href="{p("assets/fonts/fraunces-latin-wght-normal.woff2")}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{p("assets/fonts/manrope-latin-wght-normal.woff2")}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{p("assets/css/site.css")}?v=2.0.0">
+<link rel="stylesheet" href="{p("assets/css/site.css")}?v=2.1.0">
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA_ID}');</script>
 {gtm}<script type="application/ld+json">
@@ -679,7 +732,7 @@ def footer(ctx):
 <div class="footer-grid">
 <div class="footer-brand">
 <img src="{p(emblem["src"])}" width="{emblem["width"]}" height="{emblem["height"]}" alt="Thalita's Cleaning emblem" loading="lazy" decoding="async">
-<p>Family-owned residential and light commercial cleaning based in Marlborough, serving Greater Boston and MetroWest. A clean you can count on.</p>
+<p>Family-owned residential and commercial cleaning based in Marlborough, serving Greater Boston and MetroWest. A clean you can count on.</p>
 {social_list(ctx)}
 <ul class="footer-badges"><li>Insured &amp; Bonded</li><li>Background-Checked</li><li>ISSA Member</li><li>OSHA-Trained Team</li></ul>
 </div>
@@ -705,9 +758,9 @@ def footer(ctx):
 
 
 def scripts(ctx, meta):
-    s = f'<script src="{ctx.href("assets/js/site.js")}?v=2.0.0" defer></script>\n'
+    s = f'<script src="{ctx.href("assets/js/site.js")}?v=2.1.0" defer></script>\n'
     if meta.get("coverage"):
-        s += f'<script src="{ctx.href("assets/js/coverage.js")}?v=2.0.0" defer></script>\n'
+        s += f'<script src="{ctx.href("assets/js/coverage.js")}?v=2.1.0" defer></script>\n'
     return s + "</body>\n</html>\n"
 
 
@@ -824,7 +877,7 @@ def build_page(meta, body):
     out = head(ctx, meta, graph) + "\n" + header(ctx) + '\n<main id="main" tabindex="-1">\n' + main.strip() + "\n</main>\n" + footer(ctx) + "\n" + scripts(ctx, meta)
     dest = SITE / meta["path"]
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(finalize(out), encoding="utf-8")
+    dest.write_text(finalize(out), encoding="utf-8", newline="\n")
     return meta
 
 
@@ -934,8 +987,8 @@ def write_static(pages):
         lastmod = m.get("date_modified", BUILD_DATE)
         prio = m.get("priority", "0.7")
         urls.append(f"  <url>\n    <loc>{url_for(m['path'])}</loc>\n    <lastmod>{lastmod}</lastmod>\n    <priority>{prio}</priority>\n  </url>")
-    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
-    (SITE / "robots.txt").write_text(f"# Thalita's Cleaning — robots.txt (v2, {BUILD_DATE})\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n", encoding="utf-8", newline="\n")
+    (SITE / "robots.txt").write_text(f"# Thalita's Cleaning — robots.txt (v2, {BUILD_DATE})\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8", newline="\n")
     manifest = {
         "name": BIZ["short"], "short_name": "Thalita's", "description": "Residential cleaning in Greater Boston & MetroWest, MA.",
         "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FFF8F5", "theme_color": "#A15363", "lang": "en-US",
@@ -945,8 +998,8 @@ def write_static(pages):
             {"src": "assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
         ],
     }
-    (SITE / "site.webmanifest").write_text(json.dumps(manifest, indent=2) + "\n")
-    (SITE / "assets/js/coverage.js").write_text(coverage_js())
+    (SITE / "site.webmanifest").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
+    (SITE / "assets/js/coverage.js").write_text(coverage_js(), encoding="utf-8", newline="\n")
 
 
 def main():

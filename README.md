@@ -1,18 +1,18 @@
 # Thalita's Cleaning: websites monorepo
 
-This repository holds the websites of **Thalita's Cleaning LLC**, a family-owned residential and light-commercial cleaning company in Marlborough, MA, serving Greater Boston and MetroWest.
+This repository holds the websites of **Thalita's Cleaning LLC**, a family-owned residential and commercial cleaning company in Marlborough, MA, serving Greater Boston and MetroWest.
 
 | Folder | What it is | Status |
 |---|---|---|
-| `thalitas-cleaning/` | **Public site** for www.thalitascleaning.com: static HTML, CSS and JS, ready to upload to Apache/cPanel | v2.0.0 (2026-12-15) |
-| `site-src/thalitas-cleaning/` | Sources of that site: page and post templates, the builder (`build.py`), original photos, coverage data | v2.0.0 |
-| `tools/` | Maintenance scripts: image pipeline and coverage-data generator | v2.0.0 |
+| `thalitas-cleaning/` | **Public site** for www.thalitascleaning.com: static HTML, CSS and JS, ready to upload to Apache/cPanel | v2.1.0 (2026-12-15) |
+| `site-src/thalitas-cleaning/` | Sources of that site: page and post templates, the builder (`build.py`), original photos, coverage data | v2.1.0 |
+| `tools/` | Maintenance scripts: image pipeline and coverage-data generator | v2.1.0 |
 | `docs/thalitas-cleaning/` | `ARCHITECTURE.md`, `CHANGELOG.md`, `README-v1.md` (historical notes) | |
 | `docs/branding/` | Brand assets. **Do not edit.** | |
 | `archive/` | Retired files kept for reference only (commercial photos, v1 images and icons). Never deployed. | |
 | `thalitas-commercial-cleaning/` | Planned second site (commercial brand, green and gold). **Not started.** | planned |
 
-The residential site uses the rosé identity (`#C16E7A`, `#A15363`, gold `#C9A14A`, background `#FDEBE7`, ink `#1E1E24`). The Commercial brand (green and gold) does not appear on this site.
+The residential site uses the rosé identity (`#C16E7A`, `#A15363`, gold `#C9A14A`, background `#FDEBE7`, ink `#1E1E24`). The Commercial brand (green and gold) appears only in the "Meet Thalita's Commercial Cleaning" band on `commercial.html`.
 
 ## Official contact data (single source: `BIZ` in `build.py`)
 

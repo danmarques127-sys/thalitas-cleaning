@@ -72,6 +72,37 @@ PHOTOS = {
     "work-moveout-32.jpeg": "moveout/renovated-kitchen",
     "work-moveout-33.jpeg": "moveout/empty-room-hardwood",
     "work-moveout-34.jpeg": "moveout/renovated-kitchen-range",
+    # Client photo library (Google Drive, added 2026-12-15)
+    "team-fridge-detail.jpg": "team/fridge-detail",
+    "home-open-kitchen.jpg": "homes/open-kitchen",
+    "home-living-room.jpg": "homes/living-room",
+    "home-dining-room.jpg": "homes/dining-room",
+    "home-primary-bedroom.jpg": "homes/primary-bedroom",
+    "home-primary-bathroom.jpg": "homes/primary-bathroom",
+    "home-wood-kitchen.jpg": "homes/wood-kitchen",
+    "home-vaulted-bedroom.jpg": "homes/vaulted-bedroom",
+    "home-sitting-room.jpg": "homes/sitting-room",
+    "home-guest-bedroom.jpg": "homes/guest-bedroom",
+    "moveout-white-island-kitchen.jpg": "moveout/white-island-kitchen",
+    "moveout-vaulted-living-room.jpg": "moveout/vaulted-living-room",
+    "moveout-sunlit-great-room.jpg": "moveout/sunlit-great-room",
+    "moveout-apartment-kitchen.jpg": "moveout/apartment-kitchen",
+    "newbuild-bedroom.jpg": "newbuild/bedroom",
+    "newbuild-bathroom.jpg": "newbuild/bathroom",
+    "newbuild-walk-in-shower.jpg": "newbuild/walk-in-shower",
+    "newbuild-lower-level.jpg": "newbuild/lower-level",
+    "ba-cooktop-before.jpg": "ba/cooktop-before",
+    "ba-cooktop-after.jpg": "ba/cooktop-after",
+    "ba-sink-before.jpg": "ba/sink-before",
+    "ba-sink-after.jpg": "ba/sink-after",
+    "ba-fan-before.jpg": "ba/fan-before",
+    "ba-fan-after.jpg": "ba/fan-after",
+    "ba-tub-before.jpg": "ba/tub-before",
+    "ba-tub-after.jpg": "ba/tub-after",
+    "ba-fridge-before.jpg": "ba/fridge-before",
+    "ba-fridge-after.jpg": "ba/fridge-after",
+    "ba-lamp-before.jpg": "ba/lamp-before",
+    "ba-lamp-after.jpg": "ba/lamp-after",
     # Supporting images carried over from v1 (licensing: see ARCHITECTURE.md)
     "deep-cleaning.jpg": "stock/deep-cleaning-team",
     "recurring-cleaning.jpg": "stock/recurring-cleaning",
@@ -99,6 +130,7 @@ OG = {
     "blog/lvp-floor-mop", "blog/refrigerator-cleaning", "blog/fresh-bed-sheets",
     "blog/eco-friendly-supplies", "blog/bathroom-deep-clean", "blog/laundry-room",
     "blog/stove-degreasing", "stock/move-out-truck",
+    "ba/fan-after", "ba/tub-after", "newbuild/bathroom", "stock/janitorial-lobby",
 }
 
 WIDTHS = (800, 1600)
@@ -207,7 +239,7 @@ def main():
     og.save(SITE / "assets/img/og/thalitas-cleaning-default.jpg", "JPEG", quality=84, optimize=True, progressive=True)
     manifest["og/default"] = {"og": "assets/img/og/thalitas-cleaning-default.jpg"}
 
-    MANIFEST.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n")
+    MANIFEST.write_text(json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(manifest)} entries -> {MANIFEST.relative_to(ROOT)}")
 
 
