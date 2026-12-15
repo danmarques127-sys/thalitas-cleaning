@@ -70,8 +70,9 @@ jobs:
           fail: false
           args: >-
             --no-progress
-            --accept 200,204,301,302,307,308,403,405,429,999
+            --accept 200,202,204,301,302,307,308,403,405,429,999
             --max-redirects 10
+            --root-dir ${{ github.workspace }}/thalitas-cleaning
             --exclude '^https://www\.thalitascleaning\.com/'
             --exclude '^https://(www\.)?(facebook|instagram|x|twitter)\.com/'
             --exclude '^https://wa\.me/'
