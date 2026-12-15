@@ -1,13 +1,132 @@
-# sempre servir a homepage real
-DirectoryIndex index.html
+# =====================================================================
+#  Thalita's Cleaning — .htaccess (v2.0.0, 2026-12-15)
+#  Apache 2.4 / cPanel. Document root = this folder (thalitas-cleaning/).
+# =====================================================================
 
-# desativar o cache agressivo nas páginas principais
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+# ---------------------------------------------------------------------
+# 1. Canonical host: HTTPS + www  (both hosts verified to answer over
+#    HTTPS with a valid certificate on 2026-12-15)
+# ---------------------------------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^www\. [NC]
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?thalitascleaning\.com$ [NC]
+  RewriteRule ^ https://www.thalitascleaning.com%{REQUEST_URI} [R=301,L,NE]
+
+  # /index.html -> /  (one URL per page)
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ / [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+blog/index\.html[\s?] [NC]
+  RewriteRule ^blog/index\.html$ /blog/ [R=301,L]
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 2. 301 redirects — every v1 URL keeps working
+# ---------------------------------------------------------------------
+<IfModule mod_alias.c>
+  # Blog and tips listings (were built with JavaScript)
+  Redirect 301 /practically-spotless-blog.html /blog/
+  Redirect 301 /cleaning-tips.html /blog/
+  Redirect 301 /post-total.html /blog/
+  Redirect 301 /spot-all.html /blog/
+
+  # Articles -> descriptive slugs
+  Redirect 301 /post1.html /blog/how-to-clean-lvp-floors.html
+  Redirect 301 /post2.html /blog/is-cleaning-your-refrigerator-important.html
+  Redirect 301 /post3.html /blog/how-often-to-wash-bed-sheets.html
+  Redirect 301 /spot1.html /blog/why-eco-friendly-cleaning-is-worth-it.html
+  Redirect 301 /spot2.html /blog/bathroom-deep-cleaning-step-by-step.html
+  Redirect 301 /spot3.html /blog/laundry-room-organization-and-odor-tips.html
+  Redirect 301 /post-new.html /blog/how-to-remove-grease-from-stove.html
+  Redirect 301 /spot-new.html /blog/move-out-cleaning-checklist-security-deposit.html
+
+  # Old asset folders still served by the live v1 deploy (/icons, /images, /seo)
+  RedirectMatch 301 ^/icons/apple-touch-icon\.png$ /assets/icons/apple-touch-icon.png
+  RedirectMatch 301 ^/icons/favicon-(?:32x32|64x64|128x128)\.png$ /assets/icons/favicon-32.png
+  RedirectMatch 301 ^/assets/icons/favicon-(?:32x32|64x64|128x128)\.png$ /assets/icons/favicon-32.png
+  RedirectMatch 301 ^/(?:images|assets/img)/logo2?\.png$ /assets/icons/favicon-512.png
+  RedirectMatch 301 ^/seo/robots\.txt$ /robots.txt
+  RedirectMatch 301 ^/seo/sitemap\.xml$ /sitemap.xml
+  RedirectMatch 301 ^/seo/google819e7855b8eda3d8\.html$ /google819e7855b8eda3d8.html
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 3. Security headers
+# ---------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  # HSTS without preload/includeSubDomains: safe to roll back.
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+  Header unset X-Powered-By
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 4. Caching — long for versioned static assets, short for HTML
+# ---------------------------------------------------------------------
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType application/manifest+json .webmanifest
+  AddType image/x-icon .ico
+</IfModule>
+
 <IfModule mod_expires.c>
   ExpiresActive On
-  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 10 minutes"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/plain "access plus 1 hour"
+  ExpiresByType application/manifest+json "access plus 1 week"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
+
 <IfModule mod_headers.c>
-  Header set Cache-Control "no-cache, no-store, must-revalidate"
-  Header set Pragma "no-cache"
-  Header set Expires "0"
+  # HTML: short cache, always revalidate so edits show up quickly.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=600, must-revalidate"
+  </FilesMatch>
+  # CSS/JS are requested with ?v=<version>; images and fonts get new names when they change.
+  <FilesMatch "\.(css|js|webp|jpe?g|png|svg|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(ico|webmanifest)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
 </IfModule>
+
+# ---------------------------------------------------------------------
+# 5. Compression
+# ---------------------------------------------------------------------
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/javascript application/javascript application/json application/ld+json application/xml image/svg+xml application/manifest+json
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/ld+json application/xml image/svg+xml application/manifest+json
+</IfModule>
+
+# ---------------------------------------------------------------------
+# 6. Do not serve repo/editor files
+# ---------------------------------------------------------------------
+<FilesMatch "(^\.|\.(md|py|bak|log|sh)$)">
+  Require all denied
+</FilesMatch>
+<Files ".htaccess">
+  Require all denied
+</Files>
