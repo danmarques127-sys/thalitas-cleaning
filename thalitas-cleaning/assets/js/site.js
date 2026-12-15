@@ -164,4 +164,20 @@
       });
     });
   });
+  /* ---------- GA4 contact-intent events (calls, WhatsApp, email, directions, reviews) ---------- */
+  function track(name, params) {
+    if (typeof window.gtag === "function") window.gtag("event", name, params);
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    var where = a.closest(".mobile-cta") ? "mobile_bar" : a.closest("header") ? "header" : a.closest("footer") ? "footer" : "content";
+    var p = { link_location: where, page_path: location.pathname };
+    if (href.indexOf("tel:") === 0) track("click_to_call", p);
+    else if (href.indexOf("https://wa.me/") === 0) track("whatsapp_click", p);
+    else if (href.indexOf("mailto:") === 0) track("email_click", p);
+    else if (/google\.com\/maps|maps\.google|maps\.app\.goo\.gl/.test(href) && /query=229|Hudson/i.test(href)) track("directions_click", p);
+    else if (/search\.google\.com\/local\/writereview|google\.com\/maps|thumbtack\.com|facebook\.com\/.*reviews|g\.page/.test(href) && a.closest("#reviews, .review-links")) track("review_link_click", Object.assign({ review_site: a.hostname }, p));
+  });
 })();

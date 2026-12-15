@@ -43,6 +43,9 @@
 - Image pipeline (`tools/optimize_images.py`): EXIF orientation fix, WebP 800/1600 with `srcset`, explicit width and height, lazy loading. Image weight went from about 53 MB to about 9 MB.
 - Contact form via Formspree (`xldoogpg`), with a honeypot, a minimum fill time, client-side validation and a `generate_lead` GA4 event.
 - `.htaccess`: HTTPS + `www` canonical host, 301s from every v1 URL (posts, listings, `/seo/*`, `/icons/*`, logos), 10-minute HTML cache, 1-year immutable cache for assets, Brotli/Deflate compression, nosniff, Referrer-Policy, Permissions-Policy, X-Frame-Options, HSTS (no preload), and dotfile and source blocking.
+- GA4 contact-intent events: `click_to_call`, `whatsapp_click`, `email_click`, `directions_click`, `review_link_click`, `coverage_check`, in addition to `generate_lead`.
+- Credentials shown as text: "ISSA Member" and "OSHA-Trained Team" (no third-party logos); `memberOf` ISSA in the JSON-LD.
+- All photos used on the site, including the two that look like stock, belong to the business (confirmed by the owner on 2026-12-15).
 - CI: build-sync check, blocking offline internal-link check (lychee), and a non-blocking external-link report.
 
 ### Fixed
@@ -62,7 +65,7 @@
 
 ### Not validated (see ARCHITECTURE.md › Open items)
 - The claims "Licensed", "OSHA", "ISSA/GBAC" and "Workers' Comp" are kept from v1. The owner confirmed them on 2026-12-15; the developer did not see the documents.
-- Licence of the stock images. Six post dates (2025-11-01) are inferred from the v1 sitemap.
+- Six post dates (2025-11-01) are inferred from the v1 sitemap.
 
 ---
 

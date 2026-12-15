@@ -12,7 +12,7 @@
   function norm(s) {
     return s.toLowerCase().replace(/[.,]/g, " ").replace(/\b(ma|mass|massachusetts|usa|us)\b/g, " ").replace(/\s+/g, " ").trim();
   }
-  function show(kind, html) { out.className = "coverage-result is-" + kind; out.innerHTML = html; }
+  function show(kind, html) { out.className = "coverage-result is-" + kind; out.innerHTML = html; if (typeof window.gtag === "function") window.gtag("event", "coverage_check", { result: kind }); }
   function check(raw) {
     var q = norm(raw || "");
     if (!q) { out.className = "coverage-result"; out.textContent = "Enter a Massachusetts city or 5-digit ZIP code."; return; }

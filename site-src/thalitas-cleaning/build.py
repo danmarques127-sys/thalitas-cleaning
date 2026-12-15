@@ -677,7 +677,7 @@ def footer(ctx):
 <img src="{p(emblem["src"])}" width="{emblem["width"]}" height="{emblem["height"]}" alt="Thalita's Cleaning emblem" loading="lazy" decoding="async">
 <p>Family-owned residential and light commercial cleaning based in Marlborough, serving Greater Boston and MetroWest. A clean you can count on.</p>
 {social_list(ctx)}
-<ul class="footer-badges"><li>Insured &amp; Bonded</li><li>Background-Checked</li></ul>
+<ul class="footer-badges"><li>Insured &amp; Bonded</li><li>Background-Checked</li><li>ISSA Member</li><li>OSHA-Trained Team</li></ul>
 </div>
 <div><h2 class="footer-title">Services</h2><ul class="footer-list">{svc}</ul></div>
 <div><h2 class="footer-title">Company</h2><ul class="footer-list">{company}</ul></div>
@@ -742,6 +742,7 @@ def business_ld():
         "hasMap": BIZ["maps"],
         "sameAs": [u for _, u, _ in SOCIAL],
         "founder": {"@type": "Person", "name": "Thalita"},
+        "memberOf": {"@type": "Organization", "name": "ISSA, The Worldwide Cleaning Industry Association", "url": "https://www.issa.com/"},
         "knowsLanguage": ["en", "pt"],
         "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": t, "url": BASE + h}} for h, t, *_ in SERVICES],
     }
@@ -885,7 +886,7 @@ def coverage_js():
   function norm(s) {
     return s.toLowerCase().replace(/[.,]/g, " ").replace(/\\b(ma|mass|massachusetts|usa|us)\\b/g, " ").replace(/\\s+/g, " ").trim();
   }
-  function show(kind, html) { out.className = "coverage-result is-" + kind; out.innerHTML = html; }
+  function show(kind, html) { out.className = "coverage-result is-" + kind; out.innerHTML = html; if (typeof window.gtag === "function") window.gtag("event", "coverage_check", { result: kind }); }
   function check(raw) {
     var q = norm(raw || "");
     if (!q) { out.className = "coverage-result"; out.textContent = "Enter a Massachusetts city or 5-digit ZIP code."; return; }
