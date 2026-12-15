@@ -29,6 +29,43 @@
 
 ---
 
+## [v2.0.0] — Full rebuild of the residential site
+**Release date:** 2026-12-15 · **Status:** committed to GitHub `main`; **not deployed** to production (cPanel upload pending owner approval)
+
+### Added
+- Generated static site: `site-src/thalitas-cleaning/build.py` (Python standard library only) renders 23 pages with one shared header, footer and head. The output is committed in `thalitas-cleaning/`.
+- New pages: Deep Cleaning, Post-Construction Cleaning, Service Areas, a static Blog index (`blog/`), and a 404 page.
+- Blog: 8 articles migrated to `blog/<slug>.html` as static HTML, each with BlogPosting JSON-LD and its original publish date. The v1 pages built them with JavaScript.
+- Home: hero with Thalita's photo, quote form near the top, trust strip, service cards, numbered "why us", founder video (privacy-friendly YouTube facade), process timeline, real-work gallery, offline town/ZIP coverage checker, review links, FAQ (8 questions, FAQPage JSON-LD) and a final CTA.
+- SEO: unique title and description per page, canonical `https://www.thalitascleaning.com/…`, Open Graph and Twitter cards with 1200×630 images, JSON-LD (HouseCleaningService, WebSite, WebPage, BreadcrumbList, Service, FAQPage, Blog, BlogPosting), `sitemap.xml` with lastmod, `robots.txt`.
+- Favicon set (`favicon.ico` 16/32/48, PNG 16/32/180/192/512, maskable 512) and `site.webmanifest`.
+- Self-hosted variable fonts (Fraunces, Manrope; OFL). Google Fonts is no longer used.
+- Image pipeline (`tools/optimize_images.py`): EXIF orientation fix, WebP 800/1600 with `srcset`, explicit width and height, lazy loading. Image weight went from about 53 MB to about 9 MB.
+- Contact form via Formspree (`xldoogpg`), with a honeypot, a minimum fill time, client-side validation and a `generate_lead` GA4 event.
+- `.htaccess`: HTTPS + `www` canonical host, 301s from every v1 URL (posts, listings, `/seo/*`, `/icons/*`, logos), 10-minute HTML cache, 1-year immutable cache for assets, Brotli/Deflate compression, nosniff, Referrer-Policy, Permissions-Policy, X-Frame-Options, HSTS (no preload), and dotfile and source blocking.
+- CI: build-sync check, blocking offline internal-link check (lychee), and a non-blocking external-link report.
+
+### Fixed
+- Wrong phone number (774) 520-7848 removed everywhere. The only number is now (774) 581-8037.
+- Broken asset paths on Contact Us. The hCaptcha with a placeholder sitekey that blocked submissions was removed.
+- Missing title/description on two posts. Missing H1 on Residential and Move-In/Move-Out.
+- GA4 `G-VG5LYYPR54` now loads on every page. In v1 it was missing on some pages.
+- Removed `bath-hero.png`, which is another company's logo ("Eternal Trust").
+
+### Changed
+- Testimonials that looked like sample text (Sarah Johnson, Michael Rivera and others) are **no longer published**. They were replaced by links to the real Google, Thumbtack and Facebook reviews.
+- The Google Tag Manager container (GTM-PZG4CD8X, home page only in v1) was removed to avoid double-counting GA4. Its reinstatement is pending the owner's decision.
+- Commercial-brand photos moved to `archive/commercial-photos/`. Unused v1 images and icons moved to `archive/v1-original-assets/`.
+
+### Removed
+- `assets/css/style.css`, `assets/js/script.js`, `seo/` folder, v1 post and listing pages. All of them are covered by 301 redirects.
+
+### Not validated (see ARCHITECTURE.md › Open items)
+- The claims "Licensed", "OSHA", "ISSA/GBAC" and "Workers' Comp" are kept from v1 but have not been confirmed with the client.
+- Licence of the stock images. Six post dates (2025-11-01) are inferred from the v1 sitemap.
+
+---
+
 ## [v1.0.0] — Initial Production Release  
 **Release date:** 2025-01-XX
 
