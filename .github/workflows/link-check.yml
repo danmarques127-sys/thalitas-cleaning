@@ -30,13 +30,15 @@ jobs:
           python-version: "3.12"
 
       - name: Rebuild the site
-        run: python3 site-src/thalitas-cleaning/build.py
+        run: |
+          python3 site-src/thalitas-cleaning/build.py
+          python3 site-src/thalitas-commercial-cleaning/build.py
 
       - name: Fail if generated files differ from the commit
         run: |
-          if ! git diff --quiet -- thalitas-cleaning; then
-            echo "::error::thalitas-cleaning/ is out of date. Run: python3 site-src/thalitas-cleaning/build.py and commit the result."
-            git --no-pager diff --stat -- thalitas-cleaning
+          if ! git diff --quiet -- thalitas-cleaning thalitas-commercial-cleaning; then
+            echo "::error::Generated pages are out of date. Run both site-src/*/build.py and commit the result."
+            git --no-pager diff --stat -- thalitas-cleaning thalitas-commercial-cleaning
             exit 1
           fi
 
@@ -57,6 +59,17 @@ jobs:
             --root-dir ${{ github.workspace }}/thalitas-cleaning
             --exclude-path thalitas-cleaning/archive
             'thalitas-cleaning/**/*.html'
+
+      - name: Check internal links offline (commercial site)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: true
+          args: >-
+            --offline
+            --no-progress
+            --include-fragments
+            --root-dir ${{ github.workspace }}/thalitas-commercial-cleaning
+            'thalitas-commercial-cleaning/**/*.html'
 
   external-links:
     name: External links (report only)
