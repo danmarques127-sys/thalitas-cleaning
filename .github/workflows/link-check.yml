@@ -70,8 +70,7 @@ jobs:
           fail: false
           args: >-
             --no-progress
-            --accept 200,204,301,302,307,308,403,429,999
-            --exclude-mail
+            --accept 200,204,301,302,307,308,403,405,429,999
             --max-redirects 10
             --exclude '^https://www\.thalitascleaning\.com/'
             --exclude '^https://(www\.)?(facebook|instagram|x|twitter)\.com/'
