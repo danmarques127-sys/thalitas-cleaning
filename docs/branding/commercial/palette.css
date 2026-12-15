@@ -1,0 +1,8 @@
+/* Opt-in commercial brand tokens. Do not load into the existing rosé site globally. */
+.thalitas-commercial {
+  --commercial-pine: #082E25;
+  --commercial-forest: #073C30;
+  --commercial-gold: #B78D4D;
+  --commercial-cream: #F4EADB;
+  --commercial-white: #FFFFFF;
+}

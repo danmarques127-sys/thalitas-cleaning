@@ -1,0 +1,28 @@
+{
+  "brand": "Thalita's Commercial Cleaning",
+  "version": "V6",
+  "status": "V6 reference retained; latest approved boards have inconsistent printed hex values",
+  "colors": {
+    "pine": "#082E25",
+    "forest": "#073C30",
+    "gold": "#B78D4D",
+    "cream": "#F4EADB",
+    "white": "#FFFFFF"
+  },
+  "board_reference_only": {
+    "identity_overview": [
+      "#15624F",
+      "#0B2E24",
+      "#C59A52",
+      "#F9F3E4",
+      "#FFFFFF"
+    ],
+    "applications": [
+      "#0E3A2F",
+      "#1F5A46",
+      "#C9A15B",
+      "#F7EFE0",
+      "#FFFFFF"
+    ]
+  }
+}
