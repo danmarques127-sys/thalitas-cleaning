@@ -55,7 +55,10 @@ SOCIAL = [
     ("X", "https://x.com/cleanthalitas", "x"),
     ("Thumbtack", "https://www.thumbtack.com/profile/services/562867959339302929", "thumbtack"),
 ]
-GOOGLE_REVIEWS = "https://www.google.com/maps/search/?api=1&query=Thalita%27s+Cleaning+LLC+Marlborough+MA"
+GOOGLE_PLACE_ID = "ChIJu-Jv1CBBEkgRWT2qPus4lLc"   # Google Business Profile "Thalita's Cleaning LLC", verified 2026-12-15
+# Maps URLs API (documented): opens the exact Business Profile, where the reviews are
+GOOGLE_REVIEWS = f"https://www.google.com/maps/search/?api=1&query=Thalita%27s+Cleaning+LLC&query_place_id={GOOGLE_PLACE_ID}"
+GOOGLE_WRITE_REVIEW = f"https://search.google.com/local/writereview?placeid={GOOGLE_PLACE_ID}"
 
 NAV = [
     ("Home", "index.html", None),
@@ -427,10 +430,11 @@ def coverage_checker(ctx, heading="h2"):
 
 def review_links(ctx):
     return f"""<div class="review-links">
-<a class="review-link" href="{GOOGLE_REVIEWS}" target="_blank" rel="noopener"><span class="platform">Google</span><strong>Read our Google reviews</strong><span>See what neighbors say on Google Maps — and leave a review after your clean.</span><span class="text-link">Open Google {icon("arrow")}</span></a>
+<a class="review-link" href="{GOOGLE_REVIEWS}" target="_blank" rel="noopener"><span class="platform">Google</span><strong>Read our Google reviews</strong><span>See what neighbors say about us on Google.</span><span class="text-link">Open Google reviews {icon("arrow")}</span></a>
 <a class="review-link" href="{SOCIAL[4][1]}" target="_blank" rel="noopener"><span class="platform">Thumbtack</span><strong>Reviews on Thumbtack</strong><span>Client feedback and ratings on our Thumbtack profile.</span><span class="text-link">Open Thumbtack {icon("arrow")}</span></a>
 <a class="review-link" href="{SOCIAL[0][1]}" target="_blank" rel="noopener"><span class="platform">Facebook</span><strong>Follow our work</strong><span>Recent jobs, tips and updates from the team on Facebook.</span><span class="text-link">Open Facebook {icon("arrow")}</span></a>
-</div>"""
+</div>
+<p class="review-cta">Already a client? <a href="{GOOGLE_WRITE_REVIEW}" target="_blank" rel="noopener">Leave us a Google review</a> — it helps other families find us.</p>"""
 
 
 def cta_band(ctx, title="Ready for a home that feels cared for?", text="Get a clear, fixed-price quote within one business day. No pressure, no surprise fees."):

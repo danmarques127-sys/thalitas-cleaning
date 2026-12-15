@@ -178,6 +178,6 @@
     else if (href.indexOf("https://wa.me/") === 0) track("whatsapp_click", p);
     else if (href.indexOf("mailto:") === 0) track("email_click", p);
     else if (/google\.com\/maps|maps\.google|maps\.app\.goo\.gl/.test(href) && /query=229|Hudson/i.test(href)) track("directions_click", p);
-    else if (/search\.google\.com\/local\/writereview|google\.com\/maps|thumbtack\.com|facebook\.com\/.*reviews|g\.page/.test(href) && a.closest("#reviews, .review-links")) track("review_link_click", Object.assign({ review_site: a.hostname }, p));
+    else if (/search\.google\.com\/local\/(?:reviews|writereview)|google\.com\/maps|thumbtack\.com|facebook\.com\/.*reviews|g\.page/.test(href) && a.closest("#reviews, .review-links, .review-cta")) track("review_link_click", Object.assign({ review_site: a.hostname }, p));
   });
 })();

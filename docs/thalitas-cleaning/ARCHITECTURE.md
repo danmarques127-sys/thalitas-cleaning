@@ -90,6 +90,7 @@ Copy a file in `posts/`, set `slug`, `title`, `seo_title`, `description`, `date_
 - **YouTube**: nothing loads until the visitor clicks. Then `youtube-nocookie.com` is used.
 - **Coverage checker**: fully offline. It covers 86 municipalities and 217 ZIP codes from Middlesex, Norfolk and Suffolk; aliases include villages and USPS spellings. Unknown towns get "case by case, travel fee may apply".
 - **Form**: posts to Formspree with `fetch` and `Accept: application/json`. The `_gotcha` honeypot, a 3-second minimum fill time and field validation run in the browser. Without JS the form falls back to a normal POST.
+- **Google reviews**: the Business Profile is "Thalita's Cleaning LLC", Place ID `ChIJu-Jv1CBBEkgRWT2qPus4lLc` (`GOOGLE_PLACE_ID` in `build.py`), checked on 2026-12-15: 229 Hudson St, website thalitascleaning.com, 5.0 with 31 reviews. "Read our Google reviews" opens that exact profile through the Maps URLs API (`query_place_id`). "Leave us a Google review" uses `search.google.com/local/writereview?placeid=…`, which asks the visitor to sign in to Google.
 - **Analytics**: GA4 `G-VG5LYYPR54` loaded directly (gtag.js) on every page. **Decision 2026-12-15: no Google Tag Manager.** In v1 the container GTM-PZG4CD8X ran on the home page only, next to a direct GA4 tag, so nothing site-wide depended on it, and if it held a GA4 tag the home page was counted twice. Add GTM only when tags beyond GA4 are needed (Google Ads conversions, Meta pixel and so on). Then set `GTM_ID` in `build.py`, move GA4 into the container and remove the direct gtag (`GA_ID = None`), so GA4 is never loaded twice.
 - **GA4 events** (sent by `site.js` and `coverage.js`):
 
@@ -136,7 +137,6 @@ When a CSS or JS file changes, bump the `?v=` query in `head()` (currently `2.0.
 
 - Credentials **Licensed, Insured & Bonded, Workers' Comp, OSHA, ISSA/GBAC**: confirmed by the owner on 2026-12-15. Shown as text only: ISSA membership and OSHA-trained team on the home page, on Our Guarantees and in the footer badges, plus `memberOf` ISSA in the JSON-LD. The documents were not seen by the developer. **Logos:** the OSHA logo may not be used by private companies (osha.gov FAQ). The GBAC STAR seal is only for accredited organisations, under GBAC's trademark guidelines. The ISSA logo is only for current members, with files from the member portal. Third-party logos go on the site only as official files with permission; until then, the credentials are shown as text.
 - v1 testimonials looked like placeholders and are **not published**. Add real reviews only with the client's permission.
-- The Google review link is a Maps search. Replace it with the Google Business Profile review URL once confirmed.
 - **Post dates:** six articles carry 2025-11-01, inferred from the v1 sitemap's lastmod.
 - **Privacy policy:** a sentence about Formspree and YouTube was added and needs the client's review.
 - **Production differs from this repository** (it serves an older `/images/` + `/icons/` layout). Deploying v2 to cPanel is pending approval. Upload the contents of `thalitas-cleaning/` including `.htaccess`.

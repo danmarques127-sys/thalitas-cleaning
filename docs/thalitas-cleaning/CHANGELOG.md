@@ -44,6 +44,7 @@
 - Contact form via Formspree (`xldoogpg`), with a honeypot, a minimum fill time, client-side validation and a `generate_lead` GA4 event.
 - `.htaccess`: HTTPS + `www` canonical host, 301s from every v1 URL (posts, listings, `/seo/*`, `/icons/*`, logos), 10-minute HTML cache, 1-year immutable cache for assets, Brotli/Deflate compression, nosniff, Referrer-Policy, Permissions-Policy, X-Frame-Options, HSTS (no preload), and dotfile and source blocking.
 - GA4 contact-intent events: `click_to_call`, `whatsapp_click`, `email_click`, `directions_click`, `review_link_click`, `coverage_check`, in addition to `generate_lead`.
+- Google reviews now open the verified Business Profile (Place ID `ChIJu-Jv1CBBEkgRWT2qPus4lLc`), and a "Leave us a Google review" link was added.
 - Credentials shown as text: "ISSA Member" and "OSHA-Trained Team" (no third-party logos); `memberOf` ISSA in the JSON-LD.
 - All photos used on the site, including the two that look like stock, belong to the business (confirmed by the owner on 2026-12-15).
 - CI: build-sync check, blocking offline internal-link check (lychee), and a non-blocking external-link report.

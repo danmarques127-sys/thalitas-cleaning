@@ -675,3 +675,6 @@ body { padding-bottom: 72px; }
 .social-light .social a:hover { border-color: var(--rose); color: var(--rose-deep); }
 /* links inside running text of a contact item: stay inline, padding enlarges the tap area to ~44px */
 .footer-contact span a { display: inline; min-height: 0; padding-block: .75rem; }
+.review-cta { margin: 1.25rem 0 0; text-align: center; color: var(--muted); }
+.review-cta a { color: var(--rose-ink); font-weight: 700; display: inline-flex; align-items: center; min-height: 44px; }
+.review-link .text-link { margin-top: auto; }
