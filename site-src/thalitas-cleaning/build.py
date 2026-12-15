@@ -302,7 +302,7 @@ SERVICES = [
     ("deep-cleaning.html", "Deep Cleaning", "A detailed top-to-bottom reset: baseboards, build-up, appliances and the spots routine cleans miss.", "work/glass-shower-cleaned", "Glass shower detailed during a deep cleaning"),
     ("move-in-move-out.html", "Move-In / Move-Out", "Empty-home cleaning built to pass walkthroughs — inside cabinets, appliances and every edge.", "moveout/living-room-hardwood", "Empty living room after a move-out cleaning"),
     ("post-construction-cleaning.html", "Post-Construction", "Multi-pass removal of fine dust and job-site residue after remodels and renovations.", "moveout/renovated-kitchen", "Renovated kitchen after post-construction cleaning"),
-    ("commercial.html", "Commercial Cleaning", "Offices, studios and small common areas cleaned on a schedule that fits your business.", "stock/office-floor-cleaning", "Office floor being mopped"),
+    ("commercial.html", "Commercial Cleaning", "Offices, studios and common areas cleaned on a schedule that fits your business.", "stock/office-floor-cleaning", "Office floor being mopped"),
 ]
 
 

@@ -83,7 +83,7 @@
     function step() { return items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : row.clientWidth; }
     function update() {
       var end = row.scrollLeft + row.clientWidth >= row.scrollWidth - 2;
-      var seen = Math.max(1, Math.floor((row.scrollLeft + row.clientWidth + 14) / step()));
+      var seen = Math.max(1, Math.floor((row.scrollLeft + row.clientWidth + 20) / step()));
       count.textContent = (end ? items.length : Math.min(seen, items.length)) + " / " + items.length;
       prev.disabled = row.scrollLeft < 2;
       next.disabled = end;

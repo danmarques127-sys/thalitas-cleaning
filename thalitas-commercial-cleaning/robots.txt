@@ -1,0 +1,5 @@
+# Thalita's Commercial Cleaning
+User-agent: *
+Allow: /
+
+Sitemap: https://danmarques127-sys.github.io/thalitas-cleaning/thalitas-commercial-cleaning/sitemap.xml

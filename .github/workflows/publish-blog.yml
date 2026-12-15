@@ -1,0 +1,39 @@
+name: Publish blog
+
+# An article saved in the writing panel (.pages.yml) is only a text file.
+# This rebuilds the commercial site from it and commits the generated pages.
+on:
+  push:
+    branches: [ "main" ]
+    paths: [ "site-src/thalitas-commercial-cleaning/posts/**" ]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: publish-blog
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild, commit and ask GitHub Pages for a new build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 site-src/thalitas-commercial-cleaning/build.py
+          git add thalitas-commercial-cleaning
+          if git diff --cached --quiet; then echo "Nothing to publish"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish blog"
+          git pull --rebase
+          git push
+          # Commits made with this token do not start a Pages build by themselves.
+          gh api --method POST "repos/${{ github.repository }}/pages/builds"

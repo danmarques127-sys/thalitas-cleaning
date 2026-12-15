@@ -10,6 +10,7 @@
 on:
   push:
     branches: [ "main" ]
+    paths-ignore: [ "site-src/thalitas-commercial-cleaning/posts/**" ]   # publish-blog.yml builds these
   pull_request:
   schedule:
     - cron: "17 9 * * 1"   # weekly external re-check (Mondays 09:17 UTC)

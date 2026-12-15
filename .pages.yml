@@ -1,0 +1,37 @@
+# Writing panel for the commercial blog: https://app.pagescms.org (sign in with GitHub, or by e-mail invitation).
+# Saving an article commits a text file; .github/workflows/publish-blog.yml then rebuilds the pages.
+media:
+  input: thalitas-commercial-cleaning/assets/img
+  output: assets/img
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 2MB
+content:
+  - name: commercial-blog
+    label: Commercial blog
+    type: collection
+    path: site-src/thalitas-commercial-cleaning/posts
+    format: toml-frontmatter
+    filename: '{primary}.md'
+    view:
+      primary: title
+      fields: [title, date, draft]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: summary, label: Summary, type: text, required: true, description: "One or two sentences (up to 155 characters). Shown on the card and in Google." }
+      - { name: date, label: Date, type: date, required: true, options: { format: yyyy-MM-dd } }
+      - { name: image, label: Cover photo, type: image, required: true, description: "Horizontal photo, up to 2 MB. Names that end in -wide are ready to use." }
+      - { name: image_alt, label: Photo description, type: string, description: "What the photo shows, for Google and for people who cannot see it." }
+      - name: service
+        label: Related service
+        type: select
+        options:
+          values:
+            - { value: office-cleaning, label: Office cleaning }
+            - { value: retail-grocery-cleaning, label: Retail and grocery }
+            - { value: commercial-kitchen-cleaning, label: Commercial kitchen }
+            - { value: floor-care, label: Floor care }
+            - { value: restroom-cleaning, label: Restrooms }
+            - { value: post-construction-cleaning, label: Post-construction }
+      - { name: draft, label: Draft (do not publish), type: boolean, default: false }
+      - { name: body, label: Text, type: rich-text, required: true }
