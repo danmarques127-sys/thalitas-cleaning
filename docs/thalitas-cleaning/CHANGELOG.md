@@ -54,14 +54,14 @@
 
 ### Changed
 - Testimonials that looked like sample text (Sarah Johnson, Michael Rivera and others) are **no longer published**. They were replaced by links to the real Google, Thumbtack and Facebook reviews.
-- The Google Tag Manager container (GTM-PZG4CD8X, home page only in v1) was removed to avoid double-counting GA4. Its reinstatement is pending the owner's decision.
+- The Google Tag Manager container (GTM-PZG4CD8X, home page only in v1) was removed to avoid double-counting GA4. Decision (2026-12-15): it stays out until tags beyond GA4 are needed; see ARCHITECTURE.md › Analytics.
 - Commercial-brand photos moved to `archive/commercial-photos/`. Unused v1 images and icons moved to `archive/v1-original-assets/`.
 
 ### Removed
 - `assets/css/style.css`, `assets/js/script.js`, `seo/` folder, v1 post and listing pages. All of them are covered by 301 redirects.
 
 ### Not validated (see ARCHITECTURE.md › Open items)
-- The claims "Licensed", "OSHA", "ISSA/GBAC" and "Workers' Comp" are kept from v1 but have not been confirmed with the client.
+- The claims "Licensed", "OSHA", "ISSA/GBAC" and "Workers' Comp" are kept from v1. The owner confirmed them on 2026-12-15; the developer did not see the documents.
 - Licence of the stock images. Six post dates (2025-11-01) are inferred from the v1 sitemap.
 
 ---
