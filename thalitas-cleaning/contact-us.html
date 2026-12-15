@@ -1,795 +1,343 @@
-<!-- contact-us.html — SECURE + CAPTCHA (hCaptcha) + FIXED (no nested HTML) -->
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-US" class="no-js">
 <head>
-  <!-- ================= BASIC / SEO ================= -->
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <title>Request a Free Estimate | Thalita’s Cleaning LLC</title>
-  <meta name="description" content="Request a free cleaning estimate in Massachusetts. We respond within 24 hours. Residential, commercial, deep cleaning, move-in/out, and post-construction." />
-  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
-  <link rel="canonical" href="https://thalitascleaning.com/contact-us.html" />
-  <link rel="alternate" href="https://thalitascleaning.com/contact-us.html" hreflang="en" />
-
-  <!-- ================= SOCIAL META (Open Graph / Twitter) ================= -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Thalita’s Cleaning" />
-  <meta property="og:title" content="Request a Free Estimate | Thalita’s Cleaning" />
-  <meta property="og:description" content="Get a personalized cleaning quote. We respond within 24 hours." />
-  <meta property="og:url" content="https://thalitascleaning.com/contact-us.html" />
-  <meta property="og:image" content="https://thalitascleaning.com/images/hero1.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Request a Free Estimate | Thalita’s Cleaning" />
-  <meta name="twitter:description" content="Get a personalized cleaning quote. We respond within 24 hours." />
-  <meta name="twitter:image" content="https://thalitascleaning.com/images/hero1.jpg" />
-
-  <!-- ================= PERFORMANCE HINTS ================= -->
-  <link rel="preconnect" href="https://js.hcaptcha.com" crossorigin>
-
-  <!-- ================= FAVICONS & MANIFEST ================= -->
-  <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png?v=1">
-  <link rel="icon" type="image/png" sizes="64x64" href="/icons/favicon-64x64.png?v=1">
-  <link rel="icon" type="image/png" sizes="128x128" href="/icons/favicon-128x128.png?v=1">
-  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=1">
-  <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="/icons/favicon-128x128.png?v=1">
-
-  <!-- ================= CSS PRINCIPAL ================= -->
-  <link rel="stylesheet" href="style.css" />
-
-  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
-
-  <style>
-    /* utilitária global para acessibilidade */
-    .sr-only{
-      position:absolute !important;
-      width:1px;
-      height:1px;
-      padding:0;
-      margin:-1px;
-      overflow:hidden;
-      clip:rect(0,0,0,0);
-      white-space:nowrap;
-      border:0;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact &amp; Free Cleaning Quote | Thalita's Cleaning</title>
+<meta name="description" content="Request a free, fixed-price cleaning quote. Call or text (774) 581-8037, email cleaningthalitas@gmail.com or visit 229 Hudson St, Marlborough, MA 01752.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<link rel="canonical" href="https://www.thalitascleaning.com/contact-us.html">
+<meta name="theme-color" content="#A15363">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thalita&#x27;s Cleaning">
+<meta property="og:title" content="Contact &amp; Free Cleaning Quote | Thalita&#x27;s Cleaning">
+<meta property="og:description" content="Request a free, fixed-price cleaning quote. Call or text (774) 581-8037, email cleaningthalitas@gmail.com or visit 229 Hudson St, Marlborough, MA 01752.">
+<meta property="og:url" content="https://www.thalitascleaning.com/contact-us.html">
+<meta property="og:image" content="https://www.thalitascleaning.com/assets/img/og/thalitas-cleaning-default.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thalita&#x27;s Cleaning — residential cleaning in Greater Boston and MetroWest, Massachusetts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@cleanthalitas">
+<meta name="twitter:title" content="Contact &amp; Free Cleaning Quote | Thalita&#x27;s Cleaning">
+<meta name="twitter:description" content="Request a free, fixed-price cleaning quote. Call or text (774) 581-8037, email cleaningthalitas@gmail.com or visit 229 Hudson St, Marlborough, MA 01752.">
+<meta name="twitter:image" content="https://www.thalitascleaning.com/assets/img/og/thalitas-cleaning-default.jpg">
+<meta name="twitter:image:alt" content="Thalita&#x27;s Cleaning — residential cleaning in Greater Boston and MetroWest, Massachusetts">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=2.0.0">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VG5LYYPR54"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VG5LYYPR54');</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "HouseCleaningService",
+   "@id": "https://www.thalitascleaning.com/#business",
+   "name": "Thalita's Cleaning LLC",
+   "alternateName": "Thalita's Cleaning",
+   "url": "https://www.thalitascleaning.com/",
+   "telephone": "+1-774-581-8037",
+   "email": "cleaningthalitas@gmail.com",
+   "logo": "https://www.thalitascleaning.com/assets/icons/favicon-512.png",
+   "image": [
+    "https://www.thalitascleaning.com/assets/img/og/thalitas-cleaning-default.jpg",
+    "https://www.thalitascleaning.com/assets/img/og/thalita-founder-portrait.jpg"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "229 Hudson St",
+    "addressLocality": "Marlborough",
+    "addressRegion": "MA",
+    "postalCode": "01752",
+    "addressCountry": "US"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+     ],
+     "opens": "08:00",
+     "closes": "18:00"
     }
-
-    /* lock-scroll quando menu mobile aberto */
-    .no-scroll { overflow:hidden; height:100vh; }
-
-    /* ================= HEADER (copiado do seu padrão) ================= */
-    .topbar {
-      position:sticky;
-      top:0;
-      z-index:9999;
-      background:linear-gradient(180deg,#C16E7A,#A15363);
-      color:#fff;
-      border-bottom:none;
+   ],
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Middlesex County, Massachusetts"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Norfolk County, Massachusetts"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Suffolk County, Massachusetts"
+    },
+    {
+     "@type": "City",
+     "name": "Marlborough, MA"
+    },
+    {
+     "@type": "City",
+     "name": "Framingham, MA"
+    },
+    {
+     "@type": "City",
+     "name": "Hudson, MA"
+    },
+    {
+     "@type": "City",
+     "name": "Natick, MA"
+    },
+    {
+     "@type": "City",
+     "name": "Sudbury, MA"
+    },
+    {
+     "@type": "City",
+     "name": "Newton, MA"
+    },
+    {
+     "@type": "City",
+     "name": "Boston, MA"
     }
-
-    .container.header {
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      flex-wrap:wrap;
-      gap:1rem;
-      padding:0.75rem 1rem;
-      max-width:1100px;
-      margin:0 auto;
+   ],
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=229+Hudson+St%2C+Marlborough%2C+MA+01752",
+   "sameAs": [
+    "https://www.facebook.com/profile.php?id=61583193510755",
+    "https://www.instagram.com/cleaningthalitas",
+    "https://www.youtube.com/@ThalitasCleaningLLC",
+    "https://x.com/cleanthalitas",
+    "https://www.thumbtack.com/profile/services/562867959339302929"
+   ],
+   "founder": {
+    "@type": "Person",
+    "name": "Thalita"
+   },
+   "knowsLanguage": [
+    "en",
+    "pt"
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Residential Cleaning",
+      "url": "https://www.thalitascleaning.com/residential.html"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Deep Cleaning",
+      "url": "https://www.thalitascleaning.com/deep-cleaning.html"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Move-In / Move-Out",
+      "url": "https://www.thalitascleaning.com/move-in-move-out.html"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Post-Construction",
+      "url": "https://www.thalitascleaning.com/post-construction-cleaning.html"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Light Commercial",
+      "url": "https://www.thalitascleaning.com/commercial.html"
+     }
     }
-
-    .brand { display:flex; flex-direction:column; line-height:1.2; }
-
-    .brand img, .brand .logo{
-      max-height:72px;
-      height:auto;
-      width:auto;
-      display:block;
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.thalitascleaning.com/#website",
+   "url": "https://www.thalitascleaning.com/",
+   "name": "Thalita's Cleaning",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@id": "https://www.thalitascleaning.com/#business"
+   }
+  },
+  {
+   "@type": "ContactPage",
+   "@id": "https://www.thalitascleaning.com/contact-us.html#webpage",
+   "url": "https://www.thalitascleaning.com/contact-us.html",
+   "name": "Contact & Free Cleaning Quote | Thalita's Cleaning",
+   "description": "Request a free, fixed-price cleaning quote. Call or text (774) 581-8037, email cleaningthalitas@gmail.com or visit 229 Hudson St, Marlborough, MA 01752.",
+   "inLanguage": "en-US",
+   "isPartOf": {
+    "@id": "https://www.thalitascleaning.com/#website"
+   },
+   "about": {
+    "@id": "https://www.thalitascleaning.com/#business"
+   },
+   "dateModified": "2026-12-15",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.thalitascleaning.com/assets/img/og/thalitas-cleaning-default.jpg"
+   },
+   "breadcrumb": {
+    "@id": "https://www.thalitascleaning.com/contact-us.html#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.thalitascleaning.com/contact-us.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.thalitascleaning.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Contact",
+     "item": "https://www.thalitascleaning.com/contact-us.html"
     }
-
-    .nav-toggle{
-      background:#fff;
-      border:1px solid #cbd5e1;
-      border-radius:6px;
-      padding:.5rem .6rem;
-      cursor:pointer;
-      line-height:0;
-      display:none;
-    }
-    .nav-toggle .bar{
-      display:block;
-      width:22px;
-      height:2px;
-      background:#0f172a;
-      margin:4px 0;
-      border-radius:1px;
-    }
-
-    #site-nav.nav{
-      display:flex;
-      align-items:flex-start;
-      gap:1rem;
-      flex-wrap:nowrap;
-      font-family:system-ui,-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-      font-size:.9rem;
-      line-height:1.4;
-      background:transparent;
-      border:none;
-      box-shadow:none;
-      border-radius:0;
-      width:auto;
-      position:static;
-    }
-
-    .nav-list{
-      display:flex;
-      flex-wrap:wrap;
-      align-items:center;
-      gap:1rem 1.25rem;
-      list-style:none;
-      margin:0;
-      padding:0;
-    }
-
-    .nav-list > li > a{
-      text-decoration:none;
-      color:#fff;
-      font-weight:600;
-      display:inline-flex;
-      align-items:center;
-      gap:.4rem;
-    }
-    .nav-list > li > a:hover{
-      color:#fff;
-      text-decoration:underline;
-    }
-
-    .has-dropdown{ position:relative; }
-    .has-dropdown > .dropdown{
-      position:absolute;
-      top:100%;
-      left:0;
-      background:#fff;
-      border:1px solid #e5e7eb;
-      border-radius:8px;
-      padding:.5rem .75rem;
-      list-style:none;
-      min-width:180px;
-      box-shadow:0 20px 40px rgba(0,0,0,.08);
-      display:none;
-      z-index:2000;
-    }
-    .has-dropdown:hover > .dropdown{ display:block; }
-    .has-dropdown > .dropdown li a{
-      color:#0f172a;
-      font-weight:500;
-      text-decoration:none;
-      display:block;
-      padding:.4rem 0;
-    }
-    .has-dropdown > .dropdown li a:hover{ text-decoration:underline; }
-
-    .call-cta.btn{
-      white-space:nowrap;
-      font-weight:700;
-      line-height:1.2;
-      background:#fff;
-      color:#C16E7A !important;
-      border:2px solid #C16E7A;
-      border-radius:999px;
-      box-shadow:0 4px 10px rgba(0,0,0,.08);
-      padding:12px 20px;
-      text-decoration:none;
-      display:inline-block;
-      transition:all .25s ease;
-    }
-    .call-cta.btn:hover{
-      background:#A15363;
-      color:#fff !important;
-      border-color:#A15363;
-      text-decoration:none;
-      box-shadow:0 8px 20px rgba(0,0,0,.18);
-    }
-
-    @media(max-width:768px){
-      .container.header{ align-items:flex-start; }
-      .nav-toggle{ display:block; order:2; min-width:44px; min-height:44px; }
-
-      #site-nav.nav{
-        order:3;
-        flex-direction:column;
-        width:100%;
-        border:1px solid #e5e7eb;
-        border-radius:12px;
-        padding:1rem;
-        background:#fff;
-        box-shadow:0 18px 32px rgba(0,0,0,.08);
-        display:none;
-        position:static;
-        max-height:70vh;
-        overflow-y:auto;
-      }
-      #site-nav.nav.is-open{ display:flex; }
-
-      .nav-list{
-        flex-direction:column;
-        align-items:flex-start;
-        gap:.75rem;
-        width:100%;
-      }
-      .nav-list > li > a{
-        color:#0f172a;
-        font-weight:600;
-        font-size:1rem;
-        padding:.5rem 0;
-        width:100%;
-        justify-content:space-between;
-      }
-
-      .has-dropdown > .dropdown{
-        position:static;
-        border:none;
-        border-radius:0;
-        box-shadow:none;
-        padding:0 .75rem .5rem;
-        display:none;
-        background:#fff;
-        min-width:auto;
-      }
-      .has-dropdown.is-open > .dropdown{ display:block; }
-
-      .has-dropdown > a{
-        display:flex;
-        align-items:center;
-        justify-content:space-between;
-        gap:.5rem;
-      }
-      .has-dropdown > a .caret{
-        width:10px;
-        height:10px;
-        border-right:2px solid #475569;
-        border-bottom:2px solid #475569;
-        transform:rotate(45deg);
-        transition:transform .2s ease;
-      }
-      .has-dropdown.is-open > a .caret{ transform:rotate(225deg); }
-
-      .call-cta.btn{
-        display:block;
-        width:100%;
-        text-align:center;
-        margin-top:1rem;
-        font-size:1rem;
-        font-weight:700;
-        background:#5a1c2e;
-        border-color:#5a1c2e;
-        color:#fff !important;
-        box-shadow:0 8px 24px rgba(0,0,0,.18);
-      }
-      .call-cta.btn:hover{
-        background:#4a1726;
-        border-color:#4a1726;
-        color:#fff !important;
-      }
-    }
-
-    /* ================= PAGE ================= */
-    body{
-      font-family: system-ui, Arial, sans-serif;
-      background:#fff;
-      color:#0f172a;
-      margin:0;
-      line-height:1.6;
-    }
-
-    .skip-link{
-      position:absolute;
-      left:-999px;
-      top:auto;
-      width:1px;
-      height:1px;
-      overflow:hidden;
-    }
-    .skip-link:focus{
-      left:16px;
-      top:16px;
-      width:auto;
-      height:auto;
-      background:#fff;
-      color:#0f172a;
-      padding:10px 12px;
-      border-radius:10px;
-      box-shadow:0 10px 24px rgba(0,0,0,.15);
-      z-index:10000;
-    }
-
-    main{
-      max-width:900px;
-      margin:60px auto;
-      padding:0 20px 60px;
-    }
-
-    h1{
-      color:#e11d48;
-      font-size:clamp(26px, 4vw, 34px);
-      margin-bottom:10px;
-    }
-
-    p{ color:#475569; margin-bottom:18px; }
-
-    form{
-      background:#fff;
-      border:1px solid #e5e7eb;
-      border-radius:20px;
-      padding:32px;
-      box-shadow:0 8px 24px rgba(0,0,0,.06);
-    }
-
-    .form-grid{
-      display:grid;
-      gap:20px;
-      grid-template-columns:1fr;
-    }
-    @media (min-width:768px){
-      .form-grid{ grid-template-columns:1fr 1fr; }
-      .form-grid .full{ grid-column:1 / -1; }
-    }
-
-    label{
-      font-weight:600;
-      color:#0f172a;
-      display:block;
-      margin-bottom:6px;
-    }
-
-    input, textarea, select{
-      width:100%;
-      padding:12px;
-      border:1px solid #d1d5db;
-      border-radius:10px;
-      font-size:16px;
-      transition:border-color .2s;
-    }
-
-    input:focus, textarea:focus, select:focus{
-      outline:none;
-      border-color:#e11d48;
-      box-shadow:0 0 0 3px rgba(225, 29, 72, .15);
-    }
-
-    textarea{ min-height:120px; resize:vertical; }
-
-    .captcha-row{
-      margin-top:14px;
-      display:flex;
-      justify-content:flex-start;
-      align-items:flex-start;
-      gap:12px;
-      flex-wrap:wrap;
-    }
-
-    button{
-      background:#e11d48;
-      color:#fff;
-      border:none;
-      padding:14px 24px;
-      border-radius:999px;
-      font-weight:700;
-      font-size:16px;
-      cursor:pointer;
-      transition:background .2s ease;
-      margin-top:14px;
-    }
-    button:hover{ background:#c8103f; }
-    button:disabled{ opacity:.75; cursor:not-allowed; }
-
-    .privacy-note{
-      margin-top:12px;
-      font-size:.92rem;
-      color:#64748b;
-    }
-    .privacy-note a{
-      color:#e11d48;
-      font-weight:700;
-      text-decoration:none;
-    }
-    .privacy-note a:hover{ text-decoration:underline; }
-
-    .contact-info{
-      margin-top:40px;
-      background:#fdf2f8;
-      border:1px solid #fbcfe8;
-      border-radius:16px;
-      padding:24px;
-    }
-    .contact-info h2{
-      color:#e11d48;
-      margin-bottom:12px;
-    }
-    .contact-info p{
-      margin:6px 0;
-      color:#334155;
-    }
-    .contact-info a{
-      color:#e11d48;
-      text-decoration:none;
-      font-weight:600;
-    }
-    .contact-info a:hover{ text-decoration:underline; }
-
-    .form-alert{
-      margin-top:16px;
-      padding:12px 16px;
-      border-radius:12px;
-      font-weight:500;
-      display:none;
-    }
-    .form-alert.success{
-      background:#ecfdf3;
-      color:#166534;
-      border:1px solid #bbf7d0;
-      display:block;
-    }
-    .form-alert.error{
-      background:#fef2f2;
-      color:#b91c1c;
-      border:1px solid #fecaca;
-      display:block;
-    }
-  </style>
+   ]
+  }
+ ]
+}
+</script>
 </head>
-
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="utility-bar"><div class="container">
+<ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Serving Greater Boston &amp; MetroWest, MA</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon–Fri, 8 am – 6 pm</span></li></ul>
+<ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:cleaningthalitas@gmail.com">cleaningthalitas@gmail.com</a></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+17745818037">(774)&nbsp;581&#8209;8037</a></li></ul>
+</div></div>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="./" aria-label="Thalita's Cleaning — home"><img src="assets/img/brand/thalitas-wordmark-128.webp" width="316" height="128" alt="Thalita's Cleaning"></a>
+<nav class="site-nav" id="site-nav" aria-label="Main">
+<ul class="nav-list">
+<li><a class="nav-link" href="./">Home</a></li>
+<li><button class="nav-parent" type="button" aria-expanded="false">About<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><ul class="subnav"><li><a href="who-we-are.html">Who We Are</a></li><li><a href="our-guarantees.html">Our Guarantees</a></li></ul></li>
+<li><button class="nav-parent" type="button" aria-expanded="false">Services<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><ul class="subnav"><li><a href="residential.html">Residential Cleaning</a></li><li><a href="deep-cleaning.html">Deep Cleaning</a></li><li><a href="move-in-move-out.html">Move-In / Move-Out</a></li><li><a href="post-construction-cleaning.html">Post-Construction</a></li><li><a href="commercial.html">Light Commercial</a></li></ul></li>
+<li><a class="nav-link" href="service-areas.html">Service Areas</a></li>
+<li><a class="nav-link" href="blog/">Blog</a></li>
+<li><a class="nav-link" href="contact-us.html" aria-current="page">Contact</a></li>
+</ul>
+<div class="nav-cta"><a class="btn" href="contact-us.html">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--outline" href="tel:+17745818037"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> (774)&nbsp;581&#8209;8037</a></div>
+</nav>
+<div class="header-actions">
+<a class="header-phone" href="tel:+17745818037"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(774)&nbsp;581&#8209;8037</a>
+<a class="btn header-quote" href="contact-us.html">Get a Free Quote</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><span class="label">Menu</span></button>
+</div>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<section class="page-hero" aria-labelledby="page-title">
+<div class="container quote-grid">
+<div>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="./">Home</a></li><li><span aria-current="page">Contact</span></li></ol></nav>
+<p class="eyebrow">Contact &amp; free quote</p>
+<h1 id="page-title">Let's talk about your <em>home</em>.</h1>
+<p class="lead">Fill out the form and we'll reply within one business day with a personalized, fixed-price quote. Prefer to talk? Call, text or WhatsApp us.</p>
+<ul class="footer-contact footer-contact--ink">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><strong>Phone:</strong> <a href="tel:+17745818037">(774)&nbsp;581&#8209;8037</a></span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/></svg><span><strong>WhatsApp:</strong> <a href="https://wa.me/17745818037" target="_blank" rel="noopener">Message us on WhatsApp</a></span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><strong>Email:</strong> <a href="mailto:cleaningthalitas@gmail.com">cleaningthalitas@gmail.com</a></span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><strong>Address:</strong> <a href="https://www.google.com/maps/search/?api=1&amp;query=229+Hudson+St%2C+Marlborough%2C+MA+01752" target="_blank" rel="noopener">229 Hudson St, Marlborough, MA 01752</a></span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Hours:</strong> Mon–Fri, 8 am – 6 pm</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span><strong>Service area:</strong> Greater Boston &amp; MetroWest — Middlesex, Norfolk and Suffolk Counties, MA. <a href="service-areas.html">Check your town</a>.</span></li>
+</ul>
+<div class="mt-2 social-light"><ul class="social"><li><a href="https://www.facebook.com/profile.php?id=61583193510755" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" fill="currentColor" stroke="none"/></svg></a></li><li><a href="https://www.instagram.com/cleaningthalitas" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@ThalitasCleaningLLC" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/cleanthalitas" target="_blank" rel="noopener" aria-label="X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4 4 20"/></svg></a></li><li><a href="https://www.thumbtack.com/profile/services/562867959339302929" target="_blank" rel="noopener" aria-label="Thumbtack (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6l-1 6 3 3H7l3-3zM12 12v9"/></svg></a></li></ul></div>
+</div>
+<div class="form-card">
+<h2>Request a free estimate</h2>
+<p>Tell us a little about your home. Thalita or a team member will reply within one business day with a clear, fixed-price proposal.</p>
+<form class="quote-form" id="quote-contact" action="https://formspree.io/f/xldoogpg" method="POST" novalidate>
+<input type="hidden" name="_subject" value="New quote request — thalitascleaning.com">
+<input type="hidden" name="page" value="Contact">
+<div class="hp-field" aria-hidden="true"><label for="quote-contact-gotcha">Leave this field empty</label><input type="text" id="quote-contact-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<div class="form-grid">
+<div class="field"><label for="quote-contact-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="quote-contact-name" name="name" type="text" autocomplete="name" required data-validate="name" aria-describedby="quote-contact-name-error" maxlength="80"><span class="field-error" id="quote-contact-name-error"></span></div>
+<div class="field"><label for="quote-contact-phone">Phone <span class="req" aria-hidden="true">*</span></label><input id="quote-contact-phone" name="phone" type="tel" autocomplete="tel" required data-validate="phone" aria-describedby="quote-contact-phone-error" maxlength="20" inputmode="tel"><span class="field-error" id="quote-contact-phone-error"></span></div>
+<div class="field"><label for="quote-contact-email">Email <span class="req" aria-hidden="true">*</span></label><input id="quote-contact-email" name="email" type="email" autocomplete="email" required data-validate="email" aria-describedby="quote-contact-email-error" maxlength="120"><span class="field-error" id="quote-contact-email-error"></span></div>
+<div class="field"><label for="quote-contact-location">City or ZIP code <span class="req" aria-hidden="true">*</span></label><input id="quote-contact-location" name="location" type="text" autocomplete="postal-code" required data-validate="location" aria-describedby="quote-contact-location-error" maxlength="60"><span class="field-error" id="quote-contact-location-error"></span></div>
+<div class="field"><label for="quote-contact-service">Service <span class="req" aria-hidden="true">*</span></label>
+<select id="quote-contact-service" name="service" required data-validate="service" aria-describedby="quote-contact-service-error"><option value="">Choose a service</option><option>Recurring home cleaning</option><option>Deep cleaning</option><option>Move-in / move-out</option><option>Post-construction</option><option>Light commercial / office</option><option>Not sure yet</option></select>
+<span class="field-error" id="quote-contact-service-error"></span></div>
+<div class="field"><label for="quote-contact-frequency">How often?</label>
+<select id="quote-contact-frequency" name="frequency"><option>One-time</option><option>Weekly</option><option>Every two weeks</option><option>Monthly</option><option>Not sure yet</option></select></div>
+<div class="field field--full"><label for="quote-contact-message">Anything we should know?</label>
+<textarea id="quote-contact-message" name="message" maxlength="1500" placeholder="Bedrooms and bathrooms, pets, preferred days, access notes…"></textarea></div>
+</div>
+<div class="form-actions"><button class="btn btn--block" type="submit">Request my free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<p class="form-legal">Fields marked * are required. By submitting, you agree that Thalita's Cleaning may contact you by phone, text or email about this request. See our <a href="policy.html">Privacy Policy</a>.</p>
+<div class="form-status" role="status" aria-live="polite"></div>
+</form>
+</div>
+</div>
+</section>
 
-  <!-- ================= HEADER ================= -->
-  <header class="topbar" role="banner">
-    <div class="container header">
-      <a class="brand" href="index.html" aria-label="Thalita’s Cleaning - Home" rel="home">
-        <img src="images/logo.png" alt="Thalita’s Cleaning logo" class="logo" width="240" height="70" loading="eager" />
-      </a>
-
-      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
-      </button>
-
-      <nav id="site-nav" class="nav" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement">
-        <ul role="list" class="nav-list">
-          <li class="has-dropdown">
-            <a href="who-we-are.html" aria-haspopup="true" aria-expanded="false">
-              <span>About Us</span><span class="caret" aria-hidden="true"></span>
-            </a>
-            <ul class="dropdown" role="menu" aria-label="About Us submenu">
-              <li role="none"><a role="menuitem" href="who-we-are.html">Who We Are</a></li>
-              <li role="none"><a role="menuitem" href="our-guarantees.html">Our Guarantees</a></li>
-            </ul>
-          </li>
-
-          <li class="has-dropdown">
-            <a itemprop="url" href="index.html#services" aria-haspopup="true" aria-expanded="false">
-              <span itemprop="name">Services</span><span class="caret" aria-hidden="true"></span>
-            </a>
-            <ul class="dropdown" role="menu" aria-label="Services submenu">
-              <li role="none"><a role="menuitem" href="residential.html">Residential</a></li>
-              <li role="none"><a role="menuitem" href="commercial.html">Commercial</a></li>
-              <li role="none"><a role="menuitem" href="move-in-move-out.html">Move-In/Move-Out</a></li>
-            </ul>
-          </li>
-
-          <li class="has-dropdown">
-            <a itemprop="url" href="index.html#tips" aria-haspopup="true" aria-expanded="false">
-              <span itemprop="name">Tips</span><span class="caret" aria-hidden="true"></span>
-            </a>
-            <ul class="dropdown" role="menu" aria-label="Tips submenu">
-              <li role="none"><a role="menuitem" href="cleaning-tips.html">Cleaning Tips</a></li>
-              <li role="none"><a role="menuitem" href="practically-spotless-blog.html">Practically Spotless Blog</a></li>
-            </ul>
-          </li>
-
-          <li><a itemprop="url" href="index.html#coverage-area"><span itemprop="name">Coverage Area</span></a></li>
-          <li><a itemprop="url" href="index.html#why"><span itemprop="name">Why Hire Us</span></a></li>
-          <li><a itemprop="url" href="index.html#reviews"><span itemprop="name">Reviews</span></a></li>
-          <li><a itemprop="url" href="contact-us.html"><span itemprop="name">Contact Us</span></a></li>
-        </ul>
-
-        <a class="btn btn-pill btn-invert call-cta" href="contact-us.html">Request a Free Estimate</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <h1>Request a Free Estimate</h1>
-    <p>Fill out the form below and our team will contact you shortly with a personalized quote. We respond within 24 hours!</p>
-
-    <!-- Formspree endpoint -->
-    <form id="estimate-form" action="https://formspree.io/f/xldoogpg" method="POST" novalidate>
-      <!-- Honeypot (anti-bot) -->
-      <div class="sr-only" aria-hidden="true">
-        <label for="company">Company</label>
-        <input type="text" id="company" name="company" tabindex="-1" autocomplete="off">
-      </div>
-
-      <!-- Timestamp (anti-bot) -->
-      <input type="hidden" id="ts" name="_ts" value="">
-
-      <div class="form-grid">
-        <div>
-          <label for="name">Full Name *</label>
-          <input type="text" id="name" name="name" required maxlength="80" autocomplete="name">
-        </div>
-
-        <div>
-          <label for="email">Email *</label>
-          <input type="email" id="email" name="email" required maxlength="120" autocomplete="email">
-        </div>
-
-        <div>
-          <label for="phone">Phone *</label>
-          <input type="tel" id="phone" name="phone" placeholder="(774) 581-8037" required maxlength="30" autocomplete="tel">
-        </div>
-
-        <div>
-          <label for="address">Address</label>
-          <input type="text" id="address" name="address" placeholder="Street, City, ZIP" maxlength="160" autocomplete="street-address">
-        </div>
-
-        <div class="full">
-          <label for="service">Service Type *</label>
-          <select id="service" name="service" required>
-            <option value="">Select a Service</option>
-            <option value="Residential Cleaning">Residential Cleaning</option>
-            <option value="Commercial Cleaning">Commercial Cleaning</option>
-            <option value="Deep Cleaning">Deep Cleaning</option>
-            <option value="Move-In / Move-Out">Move-In / Move-Out</option>
-            <option value="Post-Construction Cleaning">Post-Construction</option>
-            <option value="Other">Other</option>
-          </select>
-        </div>
-
-        <div class="full">
-          <label for="message">Additional Details</label>
-          <textarea id="message" name="message" placeholder="Tell us about your home, size, and preferred schedule..." maxlength="1000"></textarea>
-        </div>
-
-        <!-- CAPTCHA -->
-        <div class="full">
-          <label class="sr-only" for="captcha">Captcha</label>
-          <div class="captcha-row">
-            <div class="h-captcha" data-sitekey="xxxxxxxxxxx"></div>
-          </div>
-          <p class="privacy-note" style="margin-top:10px;">
-            By submitting, you agree we may contact you about your request. See our
-            <a href="policy.html">Privacy Policy</a>.
-          </p>
-        </div>
-      </div>
-
-      <button type="submit" id="submit-btn">Send My Request</button>
-      <div id="form-alert" class="form-alert" role="status" aria-live="polite"></div>
-    </form>
-
-    <div class="contact-info">
-      <h2>Prefer to Contact Us Directly?</h2>
-      <p><strong>Phone:</strong> <a href="tel:+17745818037">(774) 581-8037</a></p>
-      <p><strong>Phone:</strong> <a href="tel:+17745207848">(774) 520-7848</a></p>
-      <p><strong>Email:</strong> <a href="mailto:cleaningthalitas@gmail.com">cleaningthalitas@gmail.com</a></p>
-      <p><strong>Service Areas:</strong> Greater Boston, MetroWest, Middlesex &amp; Norfolk Counties, MA.</p>
-    </div>
-  </main>
-
-  <!-- ================= FOOTER ================= -->
-  <div class="footer-divider" aria-hidden="true"></div>
-
-  <footer class="footer visible" role="contentinfo" aria-label="Footer">
-    <div class="container footer-grid">
-      <section class="footer-brand" aria-labelledby="footer-brand-h">
-        <h2 id="footer-brand-h" class="sr-only"></h2>
-        <img src="images/logo2.png" alt="Thalita’s Cleaning" class="footer-logo" width="180" height="52" loading="lazy">
-        <p class="footer-phone"><a href="tel:+17745818037" aria-label="Call Thalita’s Cleaning">(774) 581-8037</a></p>
-        <p class="footer-email"><a href="mailto:cleaningthalitas@gmail.com">cleaningthalitas@gmail.com</a></p>
-        <address class="footer-address">
-          <a href="https://maps.google.com/?q=229+Hudson+St,+Marlborough,+MA+01752" target="_blank" rel="noopener">
-            229 Hudson St, Marlborough, MA 01752
-          </a>
-        </address>
-
-        <ul class="footer-social" role="list" aria-label="Social links">
-          <li><a href="https://www.facebook.com/profile.php?id=61583193510755" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.2V12h2.2V9.7c0-2.2 1.3-3.4 3.3-3.4.96 0 1.97.17 1.97.17v2.17h-1.11c-1.1 0-1.44.68-1.44 1.37V12h2.45l-.39 2.9h-2.06v7A10 10 0 0 0 22 12z"></path></svg>
-          </a></li>
-          <li><a href="https://www.instagram.com/cleaningthalitas" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 .001 10.001A5 5 0 0 0 12 7zm0 2.2a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6zM18 6.6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"></path></svg>
-          </a></li>
-          <li><a href="https://www.youtube.com/@ThalitasCleaningLLC" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 7.2a4 4 0 0 0-2.8-2.8C18.9 4 12 4 12 4s-6.9 0-8.7.4A4 4 0 0 0 .5 7.2 41.8 41.8 0 0 0 0 12c0 1.6.1 3.2.5 4.8a4 4 0 0 0 2.8 2.8C5.1 20 12 20 12 20s6.9 0 8.7-.4a4 4 0 0 0 2.8-2.8c.3-1.6.5-3.2.5-4.8 0-1.6-.2-3.2-.5-4.8zM9.8 15.3V8.7l6 3.3-6 3.3z"></path></svg>
-          </a></li>
-          <li><a href="https://x.com/cleanthalitas" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h4.6l5.4 7.1L18 3h3.6l-7.2 9.2L22 21h-4.6l-5.8-7.6L9 21H5.4l7.4-9.4L3 3z"></path></svg>
-          </a></li>
-          <li><a href="https://www.thumbtack.com/profile/services/562867959339302929" target="_blank" rel="noopener" aria-label="Thumbtack" title="Thumbtack">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c3.3 0 6 2.5 6 5.6 0 2.2-1.5 4.1-3.7 4.9l-.6 6.3a.9.9 0 0 1-1.4.7l-1.8-1.1a.9.9 0 0 0-1 .1l-1.2.9a.7.7 0 0 1-1.1-.7l1.1-6.1C7.3 12 6 10 6 7.7 6 4.5 8.7 2 12 2z"></path></svg>
-          </a></li>
-          <li><a href="mailto:cleaningthalitas@gmail.com" aria-label="Email" title="Email">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6zm2 .3V6l8 5 8-5v.3L12 12 4 6.3z"></path></svg>
-          </a></li>
-        </ul>
-
-        <ul class="footer-badges" role="list">
-          <li>Insured &amp; Bonded</li>
-          <li>Background-Checked</li>
-        </ul>
-      </section>
-
-      <nav class="footer-col" aria-labelledby="footer-services-h">
-        <h3 id="footer-services-h">Services</h3>
-        <ul role="list">
-          <li><a href="residential.html">Residential Cleaning</a></li>
-          <li><a href="residential.html">Deep Cleaning</a></li>
-          <li><a href="move-in-move-out.html">Move-In / Move-Out</a></li>
-          <li><a href="commercial.html">Office &amp; Janitorial</a></li>
-          <li><a href="commercial.html">Post-Construction</a></li>
-        </ul>
-      </nav>
-
-      <nav class="footer-col" aria-labelledby="footer-company-h">
-        <h3 id="footer-company-h">Company</h3>
-        <ul role="list">
-          <li><a href="index.html#why">Why Hire Us</a></li>
-          <li><a href="who-we-are.html">About Us</a></li>
-          <li><a href="index.html#reviews">Reviews</a></li>
-          <li><a href="index.html#coverage-area">Coverage Area</a></li>
-          <li><a class="footer-cta" href="index.html#faq">FAQ</a></li>
-        </ul>
-      </nav>
-
-      <nav class="footer-col" aria-labelledby="footer-resources-h">
-        <h3 id="footer-resources-h">Resources</h3>
-        <ul role="list">
-          <li><a href="cleaning-tips.html">Cleaning Tips</a></li>
-          <li><a href="practically-spotless-blog.html">Checklists</a></li>
-          <li><a href="policy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms of Use</a></li>
-        </ul>
-      </nav>
-    </div>
-
-    <hr class="footer-sep" aria-hidden="true">
-
-    <div class="container footer-legal">
-      <p class="footline">Serving Greater Boston &amp; MetroWest · Mon–Fri 8am–6pm · Massachusetts</p>
-      <p class="disclaimer">© <span id="year">2025</span> Thalita’s Cleaning. All rights reserved.</p>
-      <p class="tagline">A clean you can count on.</p>
-    </div>
-  </footer>
-
-  <!-- ================= JS: NAV + FORM (CAPTCHA + ANTISPAM) ================= -->
-  <script>
-    // ================= NAV MOBILE (alinhado com seu padrão) =================
-    (function () {
-      const btn = document.querySelector('.nav-toggle');
-      const nav = document.getElementById('site-nav');
-      if (!btn || !nav) return;
-
-      btn.addEventListener('click', () => {
-        const isOpen = nav.classList.toggle('is-open');
-        btn.setAttribute('aria-expanded', String(isOpen));
-        document.body.classList.toggle('no-scroll', isOpen);
-      });
-
-      // dropdown mobile (abre ao clicar no item)
-      document.querySelectorAll('.has-dropdown > a').forEach(a => {
-        a.addEventListener('click', (e) => {
-          if (window.matchMedia('(max-width: 768px)').matches) {
-            e.preventDefault();
-            a.parentElement.classList.toggle('is-open');
-          }
-        });
-      });
-    })();
-
-    // ================= FORM SUBMIT (Formspree + hCaptcha + honeypot) =================
-    (function () {
-      const form = document.getElementById('estimate-form');
-      const alertBox = document.getElementById('form-alert');
-      const submitBtn = document.getElementById('submit-btn');
-      const honey = document.getElementById('company');
-      const tsField = document.getElementById('ts');
-
-      if (!form || !alertBox || !submitBtn) return;
-
-      // timestamp anti-bot
-      const loadedAt = Date.now();
-      if (tsField) tsField.value = String(loadedAt);
-
-      function showAlert(type, msg) {
-        alertBox.className = 'form-alert ' + type;
-        alertBox.textContent = msg;
-        alertBox.style.display = 'block';
-      }
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-
-        alertBox.className = 'form-alert';
-        alertBox.style.display = 'none';
-
-        // honeypot
-        if (honey && honey.value.trim() !== '') {
-          return; // silencioso
-        }
-
-        // tempo mínimo (bots enviam instantâneo)
-        const elapsed = Date.now() - loadedAt;
-        if (elapsed < 3000) {
-          showAlert('error', 'Please wait a moment and try again.');
-          return;
-        }
-
-        // CAPTCHA obrigatório
-        const hasHcaptcha = typeof window.hcaptcha !== 'undefined';
-        if (!hasHcaptcha) {
-          showAlert('error', 'Captcha failed to load. Please refresh the page and try again.');
-          return;
-        }
-
-        const token = window.hcaptcha.getResponse();
-        if (!token) {
-          showAlert('error', 'Please complete the captcha before sending.');
-          return;
-        }
-
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending...';
-
-        try {
-          const formData = new FormData(form);
-
-          // info extra (opcional)
-          formData.append('source', 'thalitas-cleaning-website');
-          formData.append('page', 'contact-us');
-
-          // o token do hCaptcha já vai no formData automaticamente (h-captcha-response),
-          // mas garantimos aqui também:
-          formData.set('h-captcha-response', token);
-
-          const response = await fetch(form.action, {
-            method: 'POST',
-            body: formData,
-            headers: { 'Accept': 'application/json' }
-          });
-
-          if (response.ok) {
-            form.reset();
-            try { window.hcaptcha.reset(); } catch (_) {}
-            showAlert('success', 'Thank you! Your request has been sent. We will contact you soon.');
-          } else {
-            let data = null;
-            try { data = await response.json(); } catch (_) {}
-            const msg = (data && (data.error || data.message)) ? (data.error || data.message) : 'There was a problem sending your request.';
-            throw new Error(msg);
-          }
-        } catch (err) {
-          showAlert('error', 'Oops, something went wrong. Please try again or call (774) 581-8037.');
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Send My Request';
-        }
-      });
-    })();
-
-    // ================= YEAR =================
-    (function () {
-      const y = document.getElementById('year');
-      if (y) y.textContent = String(new Date().getFullYear());
-    })();
-  </script>
-
-  <!-- Se você já tem script.js global e quer manter, pode deixar este também: -->
-  <script src="script.js" defer></script>
+<section class="section section--blush" aria-labelledby="process-title">
+<div class="container">
+<div class="section-head"><p class="eyebrow">What happens next</p><h2 id="process-title">From message to clean home.</h2></div>
+<ol class="timeline"><li class="reveal"><h3>Request a free quote</h3><p>Use the form, call or text. Share photos or book a quick walk-through — whatever is easiest for you.</p></li><li class="reveal"><h3>Get a fixed-price plan</h3><p>We define the scope, add-ons and frequency in writing, so you know exactly what you're paying for.</p></li><li class="reveal"><h3>We clean by checklist</h3><p>A trained, background-checked team follows a room-by-room checklist with the products you prefer.</p></li><li class="reveal"><h3>Walk-through &amp; follow-up</h3><p>Something missed? Tell us within 24–48 hours and we'll come back to make it right.</p></li></ol>
+</div>
+</section>
+</main>
+<footer class="site-footer on-dark">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<img src="assets/img/brand/thalitas-emblem-320.webp" width="349" height="320" alt="Thalita's Cleaning emblem" loading="lazy" decoding="async">
+<p>Family-owned residential and light commercial cleaning based in Marlborough, serving Greater Boston and MetroWest. A clean you can count on.</p>
+<ul class="social"><li><a href="https://www.facebook.com/profile.php?id=61583193510755" target="_blank" rel="noopener" aria-label="Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" fill="currentColor" stroke="none"/></svg></a></li><li><a href="https://www.instagram.com/cleaningthalitas" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@ThalitasCleaningLLC" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a></li><li><a href="https://x.com/cleanthalitas" target="_blank" rel="noopener" aria-label="X (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4l16 16M20 4 4 20"/></svg></a></li><li><a href="https://www.thumbtack.com/profile/services/562867959339302929" target="_blank" rel="noopener" aria-label="Thumbtack (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 3h6l-1 6 3 3H7l3-3zM12 12v9"/></svg></a></li></ul>
+<ul class="footer-badges"><li>Insured &amp; Bonded</li><li>Background-Checked</li></ul>
+</div>
+<div><h2 class="footer-title">Services</h2><ul class="footer-list"><li><a href="residential.html">Residential Cleaning</a></li><li><a href="deep-cleaning.html">Deep Cleaning</a></li><li><a href="move-in-move-out.html">Move-In / Move-Out</a></li><li><a href="post-construction-cleaning.html">Post-Construction</a></li><li><a href="commercial.html">Light Commercial</a></li></ul></div>
+<div><h2 class="footer-title">Company</h2><ul class="footer-list"><li><a href="who-we-are.html">Who We Are</a></li><li><a href="our-guarantees.html">Our Guarantees</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="blog/">Blog &amp; Cleaning Tips</a></li><li><a href="contact-us.html">Contact &amp; Free Quote</a></li><li><a href="link.html">Quick Links</a></li></ul></div>
+<div><h2 class="footer-title">Contact</h2>
+<ul class="footer-contact">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+17745818037">(774)&nbsp;581&#8209;8037</a></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/></svg><a href="https://wa.me/17745818037" target="_blank" rel="noopener">WhatsApp</a></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:cleaningthalitas@gmail.com">cleaningthalitas@gmail.com</a></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&query=229+Hudson+St%2C+Marlborough%2C+MA+01752" target="_blank" rel="noopener">229 Hudson St, Marlborough, MA 01752</a></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon–Fri, 8 am – 6 pm</span></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p class="mb-0">© 2026 Thalita&#x27;s Cleaning LLC. All rights reserved.</p>
+<ul><li><a href="policy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="sitemap.xml">Sitemap</a></li></ul>
+</div>
+</div>
+</footer>
+<div class="mobile-cta"><a class="btn btn--outline" href="tel:+17745818037"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Call</a><a class="btn" href="contact-us.html">Free Quote</a></div>
+<script src="assets/js/site.js?v=2.0.0" defer></script>
 </body>
 </html>

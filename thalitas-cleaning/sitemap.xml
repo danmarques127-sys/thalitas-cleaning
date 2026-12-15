@@ -1,165 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-  <!-- HOME -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.thalitascleaning.com/</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://www.thalitascleaning.com/icons/favicon-128x128.png</image:loc>
-      <image:title>Thalita's Cleaning LLC - Residential &amp; Commercial Cleaning</image:title>
-    </image:image>
+    <loc>https://www.thalitascleaning.com/blog/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
   </url>
-
-  <!-- INSTITUCIONAIS / CONFIANÇA -->
-  <url>
-    <loc>https://www.thalitascleaning.com/who-we-are.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/our-guarantees.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- SERVIÇOS -->
-  <url>
-    <loc>https://www.thalitascleaning.com/residential.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
   <url>
     <loc>https://www.thalitascleaning.com/commercial.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
   </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/move-in-move-out.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.88</priority>
-  </url>
-
-  <!-- CONTATO / ORÇAMENTO -->
   <url>
     <loc>https://www.thalitascleaning.com/contact-us.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.9</priority>
   </url>
-
-  <!-- BLOG / CONTEÚDO -->
   <url>
-    <loc>https://www.thalitascleaning.com/practically-spotless-blog.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
+    <loc>https://www.thalitascleaning.com/deep-cleaning.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://www.thalitascleaning.com/cleaning-tips.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.72</priority>
+    <loc>https://www.thalitascleaning.com/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>1.0</priority>
   </url>
-
-  <!-- POSTS INDIVIDUAIS -->
   <url>
-    <loc>https://www.thalitascleaning.com/post1.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.thalitascleaning.com/link.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.4</priority>
   </url>
-
   <url>
-    <loc>https://www.thalitascleaning.com/post2.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.thalitascleaning.com/move-in-move-out.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.9</priority>
   </url>
-
   <url>
-    <loc>https://www.thalitascleaning.com/post3.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://www.thalitascleaning.com/our-guarantees.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
   </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/post-new.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.65</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/post-total.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.65</priority>
-  </url>
-
-  <!-- SÉRIE SPOT -->
-  <url>
-    <loc>https://www.thalitascleaning.com/spot1.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.55</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/spot2.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.55</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/spot3.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.55</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/spot-all.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.thalitascleaning.com/spot-new.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- PÁGINAS LEGAIS -->
   <url>
     <loc>https://www.thalitascleaning.com/policy.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.3</priority>
   </url>
-
+  <url>
+    <loc>https://www.thalitascleaning.com/post-construction-cleaning.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/residential.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/service-areas.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://www.thalitascleaning.com/terms.html</loc>
-    <lastmod>2025-11-01</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.3</priority>
   </url>
-
+  <url>
+    <loc>https://www.thalitascleaning.com/who-we-are.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/laundry-room-organization-and-odor-tips.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/is-cleaning-your-refrigerator-important.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/how-to-clean-lvp-floors.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/how-often-to-wash-bed-sheets.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/bathroom-deep-cleaning-step-by-step.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/why-eco-friendly-cleaning-is-worth-it.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/move-out-cleaning-checklist-security-deposit.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.thalitascleaning.com/blog/how-to-remove-grease-from-stove.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
